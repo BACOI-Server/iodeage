@@ -274,7 +274,7 @@
     .book-strip-actions{justify-content:flex-start}
   }
   .photos{
-    display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:26px;
+    display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:26px;align-items:start;
   }
   .photo{
     margin:0;border-radius:14px;overflow:hidden;background:#fff;
@@ -283,16 +283,11 @@
   }
   .photo img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;background:var(--sand-200)}
   .photo figcaption{padding:10px 14px 12px;font-size:13.5px;color:var(--ink-soft);font-weight:600;line-height:1.55}
-  .photo.wide{grid-column:span 2}
-  .photo.wide img{aspect-ratio:16/9}
   @media (max-width:900px){
     .photos{grid-template-columns:repeat(2,1fr)}
-    .photo.wide{grid-column:span 2}
   }
   @media (max-width:520px){
     .photos{grid-template-columns:1fr}
-    .photo.wide{grid-column:span 1}
-    .photo.wide img{aspect-ratio:4/3}
   }
 
   /* ---------- base camp cta ---------- */
@@ -549,12 +544,12 @@
         <p>매장에서 촬영한 실제 사진입니다. 외관과 주차장, 홀, 상차림 순으로 놓았습니다.</p>
       </div>
       <div class="photos">
-        <figure class="photo wide">
+        <figure class="photo">
           <img src="images/store-parking.jpg" width="1200" height="866" loading="lazy" decoding="async"
                alt="이오대게 하저점 매장 앞 전면 주차장에 차량이 주차된 모습">
           <figcaption>매장 앞 전면 무료 주차 — 차에서 내려 바로 입구로 들어갑니다.</figcaption>
         </figure>
-        <figure class="photo wide">
+        <figure class="photo">
           <img src="images/hall-oceanview.jpg" width="1200" height="849" loading="lazy" decoding="async"
                alt="이오대게 하저점 매장 내부 홀, 창 너머로 바다가 보이는 좌석">
           <figcaption>블루 &amp; 화이트 홀 — 창가 쪽으로 하저 바다가 보입니다.</figcaption>
@@ -569,12 +564,12 @@
                alt="해가 진 뒤 불을 켠 이오대게 하저점 외관">
           <figcaption>해가 진 뒤의 매장 외관 · 21:00까지 영업</figcaption>
         </figure>
-        <figure class="photo wide">
+        <figure class="photo">
           <img src="images/daege-steam.jpg" width="1200" height="1165" loading="lazy" decoding="async"
                alt="접시에 담아 낸 대게찜, 다리 살과 몸통·게딱지 속 알">
           <figcaption>대게찜 — 다리 살과 몸통, 게딱지 속 알까지.</figcaption>
         </figure>
-        <figure class="photo wide">
+        <figure class="photo">
           <img src="images/table-course.jpg" width="1200" height="1200" loading="lazy" decoding="async"
                alt="대게 다리와 해산물, 반찬이 한상 차려진 이오대게 하저점 상차림">
           <figcaption>대게 코스 상차림 한 상</figcaption>
