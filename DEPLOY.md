@@ -1,7 +1,23 @@
 # 영덕대게.kr 연결 안내서
 
-기준일: 2026-12-07 · 작성: 콩콩 (배경 작업)
+기준일: 2026-12-08 · 작성: 콩콩 (배경 작업)
 도메인: 영덕대게.kr = `xn--o79aj6jjhi37d.kr`
+
+---
+
+## 0. 배포 상태 (2026-12-08)
+
+| 항목 | 상태 |
+|---|---|
+| 저장소 | https://github.com/BACOI-Server/iodeage (PUBLIC) |
+| 브랜치 | `main` · 커밋 `3f91a63` → 현재 |
+| 업로드된 파일 | `index.html`, `images/` (사진 8장 + `og-image.jpg`), `robots.txt`, `.nojekyll`, `DEPLOY.md` |
+| GitHub Pages | **아직 꺼짐** — 저장소 Settings → Pages에서 직접 켜야 함(Pickle의 GitHub 앱에 Pages 권한이 없어 API로 켜지지 않음) |
+| 목표 주소 | `https://bacoi-server.github.io/iodeage/` (Pages 켠 뒤) |
+| canonical / og:url | 현재 github.io 주소로 지정. **도메인 연결 후 `https://xn--o79aj6jjhi37d.kr/`로 바꿀 것** |
+| CNAME 파일 | 없음 (도메인 연결 전에는 넣지 않음) |
+
+사진은 `images/` 폴더의 상대 경로로 불러옵니다. 사진을 바꿀 때는 파일명을 유지하거나 `index.html`의 `src`도 함께 고쳐야 합니다.
 
 ---
 
