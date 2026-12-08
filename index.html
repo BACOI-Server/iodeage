@@ -8,14 +8,19 @@
 <meta name="keywords" content="영덕대게, 영덕 여행 코스, 강구면 대게 맛집, 이오대게 하저점, 하저해수욕장, 삼사해상공원, 영덕 해맞이공원, 벌영리 메타세쿼이아, 팔각산, 반려견 동반 영덕">
 <meta name="author" content="이오대게 하저점">
 <meta name="robots" content="index,follow">
-<link rel="canonical" href="https://xn--o79aj6jjhi37d.kr/">
+<link rel="canonical" href="https://bacoi-server.github.io/iodeage/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="영덕대게.kr">
 <meta property="og:title" content="영덕대게.kr | 이오대게 하저점에서 출발하는 영덕 관광 코스 4가지">
 <meta property="og:description" content="하저점을 기준점으로 만든 영덕 관광 코스 4가지 — 효도·가족·반려견·명산. 실제 차량 이동 시간과 주차·반려동물 동반 정보 포함.">
-<meta property="og:url" content="https://xn--o79aj6jjhi37d.kr/">
+<meta property="og:url" content="https://bacoi-server.github.io/iodeage/">
+<meta property="og:image" content="https://bacoi-server.github.io/iodeage/images/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="이오대게 하저점 매장 외관과 앞 주차장">
 <meta property="og:locale" content="ko_KR">
-<meta name="twitter:card" content="summary">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://bacoi-server.github.io/iodeage/images/og-image.jpg">
 <meta name="theme-color" content="#0d2b3e">
 <style>
   :root{
@@ -88,6 +93,12 @@
       radial-gradient(900px 420px at 0% 110%, rgba(217,164,65,.18), transparent 65%),
       linear-gradient(160deg,var(--sea-900) 0%, var(--sea-800) 45%, var(--sea-700) 100%);
   }
+  .hero::before{
+    content:"";position:absolute;inset:0;z-index:0;
+    background:url("images/store-parking.jpg") center 35%/cover no-repeat;
+    opacity:.26;filter:saturate(115%);
+  }
+  .hero .wrap{z-index:2}
   .hero::after{
     content:"";position:absolute;left:0;right:0;bottom:-1px;height:70px;pointer-events:none;
     background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 70' preserveAspectRatio='none'><path d='M0,40 C150,70 300,10 450,32 C600,54 750,4 900,26 C1020,44 1110,30 1200,22 L1200,70 L0,70 Z' fill='%23fdfaf4'/></svg>") no-repeat center bottom/100% 100%;
@@ -119,6 +130,11 @@
   .btn-primary:hover{background:var(--crab-dark);color:#fff}
   .btn-ghost{border-color:rgba(255,255,255,.35);color:#fff;background:rgba(255,255,255,.06)}
   .btn-ghost:hover{background:rgba(255,255,255,.16);color:#fff}
+  .btn-naver{background:#03c75a;color:#fff}
+  .btn-naver:hover{background:#02b350;color:#fff}
+  .btn-naver svg{flex:none}
+  .btn-outline{background:#fff;border-color:var(--sand-200);color:var(--sea-700);box-shadow:0 4px 14px rgba(8,32,47,.06)}
+  .btn-outline:hover{background:var(--sand-100);color:var(--sea-800)}
   .hero-facts{
     list-style:none;margin:0;padding:0;
     display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:1px;
@@ -242,6 +258,43 @@
   }
   .tip b{color:#8a5f14}
 
+  /* ---------- photo gallery ---------- */
+  .gallery-head{margin:40px 0 0}
+  .gallery-head h3{font-size:clamp(18px,2.2vw,21px);margin:0 0 6px;color:var(--sea-800)}
+  .gallery-head p{margin:0;font-size:14.5px;color:var(--ink-soft)}
+  .book-strip{
+    margin-top:26px;display:grid;grid-template-columns:1.5fr auto;gap:20px;align-items:center;
+    background:#eaf6ef;border:1px solid #c7e6d4;border-radius:var(--radius);padding:22px 24px;
+  }
+  .book-strip h3{margin:0 0 6px;font-size:17.5px;color:#0f6b3c}
+  .book-strip p{margin:0;font-size:14.5px;color:#3d6b54}
+  .book-strip-actions{display:flex;flex-wrap:wrap;gap:10px;justify-content:flex-end}
+  @media (max-width:780px){
+    .book-strip{grid-template-columns:1fr;padding:20px}
+    .book-strip-actions{justify-content:flex-start}
+  }
+  .photos{
+    display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:26px;
+  }
+  .photo{
+    margin:0;border-radius:14px;overflow:hidden;background:#fff;
+    border:1px solid var(--sand-200);box-shadow:0 4px 14px rgba(8,32,47,.05);
+    display:flex;flex-direction:column;
+  }
+  .photo img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;background:var(--sand-200)}
+  .photo figcaption{padding:10px 14px 12px;font-size:13.5px;color:var(--ink-soft);font-weight:600;line-height:1.55}
+  .photo.wide{grid-column:span 2}
+  .photo.wide img{aspect-ratio:16/9}
+  @media (max-width:900px){
+    .photos{grid-template-columns:repeat(2,1fr)}
+    .photo.wide{grid-column:span 2}
+  }
+  @media (max-width:520px){
+    .photos{grid-template-columns:1fr}
+    .photo.wide{grid-column:span 1}
+    .photo.wide img{aspect-ratio:4/3}
+  }
+
   /* ---------- base camp cta ---------- */
   .reasons-title{
     font-size:clamp(18px,2.2vw,21px);margin:34px 0 0;color:var(--sea-800);
@@ -315,6 +368,9 @@
     background:radial-gradient(circle,rgba(94,200,196,.35),transparent 70%);
   }
   .map-card h3{color:#fff}
+  .map-embed{margin-top:22px}
+  .map-embed iframe{display:block;width:100%;border-radius:var(--radius);box-shadow:var(--shadow);background:var(--sand-200)}
+  .map-note{margin:10px 0 0;font-size:13.5px;color:var(--ink-soft)}
   .map-card address{font-style:normal;font-size:18px;font-weight:700;margin:6px 0 16px}
   .map-card .row{display:flex;flex-wrap:wrap;gap:10px}
 
@@ -388,6 +444,7 @@
       <a href="#distances">명소 거리</a>
       <a href="#spots">명소 안내</a>
       <a href="#store">매장 정보</a>
+      <a href="#store-photos">매장 사진</a>
       <a href="#directions">오시는 길</a>
       <a href="#faq">자주 묻는 질문</a>
     </nav>
@@ -410,6 +467,10 @@
         <a class="btn btn-primary" href="tel:+8250714658838">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M5 4h4l2 5-3 2a12 12 0 0 0 5 5l2-3 5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>
           0507-1465-8838 전화
+        </a>
+        <a class="btn btn-naver" href="https://m.place.naver.com/restaurant/1090286096/booking" target="_blank" rel="noopener noreferrer">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M4 4h16a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-7l-5 4v-4H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zm3 4v5h2V9.9L12.3 13H14V8h-2v3.1L8.7 8H7z"/></svg>
+          네이버 예약
         </a>
         <a class="btn btn-ghost" href="#courses">코스 4가지 보기</a>
       </div>
@@ -480,6 +541,64 @@
           <span class="tag">메뉴</span>
           <b>4종 대게 코스 + 수제 이오돈가스</b>
           <p>어른은 살얼음 대게회부터 이어지는 4종 코스, 아이는 수제 이오돈가스와 게딱지 볶음밥. 한 자리에서 같이 해결됩니다.</p>
+        </div>
+      </div>
+
+      <div class="gallery-head" id="store-photos">
+        <h3>매장 사진</h3>
+        <p>매장에서 촬영한 실제 사진입니다. 외관과 주차장, 홀, 상차림 순으로 놓았습니다.</p>
+      </div>
+      <div class="photos">
+        <figure class="photo wide">
+          <img src="images/store-parking.jpg" width="1200" height="866" loading="lazy" decoding="async"
+               alt="이오대게 하저점 매장 앞 전면 주차장에 차량이 주차된 모습">
+          <figcaption>매장 앞 전면 무료 주차 — 차에서 내려 바로 입구로 들어갑니다.</figcaption>
+        </figure>
+        <figure class="photo wide">
+          <img src="images/hall-oceanview.jpg" width="1200" height="849" loading="lazy" decoding="async"
+               alt="이오대게 하저점 매장 내부 홀, 창 너머로 바다가 보이는 좌석">
+          <figcaption>블루 &amp; 화이트 홀 — 창가 쪽으로 하저 바다가 보입니다.</figcaption>
+        </figure>
+        <figure class="photo">
+          <img src="images/store-exterior.jpg" width="1200" height="1200" loading="lazy" decoding="async"
+               alt="영덕대게로 변에서 본 이오대게 하저점 외관과 간판">
+          <figcaption>영덕대게로에서 본 매장 외관</figcaption>
+        </figure>
+        <figure class="photo">
+          <img src="images/store-night.jpg" width="1200" height="1200" loading="lazy" decoding="async"
+               alt="해가 진 뒤 불을 켠 이오대게 하저점 외관">
+          <figcaption>해가 진 뒤의 매장 외관 · 21:00까지 영업</figcaption>
+        </figure>
+        <figure class="photo wide">
+          <img src="images/daege-steam.jpg" width="1200" height="1165" loading="lazy" decoding="async"
+               alt="접시에 담아 낸 대게찜, 다리 살과 몸통·게딱지 속 알">
+          <figcaption>대게찜 — 다리 살과 몸통, 게딱지 속 알까지.</figcaption>
+        </figure>
+        <figure class="photo wide">
+          <img src="images/table-course.jpg" width="1200" height="1200" loading="lazy" decoding="async"
+               alt="대게 다리와 해산물, 반찬이 한상 차려진 이오대게 하저점 상차림">
+          <figcaption>대게 코스 상차림 한 상</figcaption>
+        </figure>
+        <figure class="photo">
+          <img src="images/hwe-plate.jpg" width="1003" height="1200" loading="lazy" decoding="async"
+               alt="회와 대게를 담아 낸 회 상차림 접시">
+          <figcaption>회 상차림</figcaption>
+        </figure>
+        <figure class="photo">
+          <img src="images/donkatsu-hwe.jpg" width="935" height="1200" loading="lazy" decoding="async"
+               alt="수제 이오돈가스와 이오물회, 창가 자리에서 바다를 보며 놓인 상차림">
+          <figcaption>수제 이오돈가스와 이오물회 — 창가 자리에서</figcaption>
+        </figure>
+      </div>
+
+      <div class="book-strip">
+        <div>
+          <h3>네이버 예약으로 자리와 시간을 먼저 잡으세요</h3>
+          <p>네이버 플레이스 ‘이오대게 하저점’ 예약 탭에서 날짜·시간을 골라 바로 확정됩니다. 전화 예약도 됩니다.</p>
+        </div>
+        <div class="book-strip-actions">
+          <a class="btn btn-naver" href="https://m.place.naver.com/restaurant/1090286096/booking" target="_blank" rel="noopener noreferrer">네이버 예약</a>
+          <a class="btn btn-outline" href="tel:+8250714658838">0507-1465-8838 전화</a>
         </div>
       </div>
     </div>
@@ -682,9 +801,10 @@
         <div>
           <p class="eyebrow" style="margin-bottom:14px">Start &amp; Back</p>
           <h3>네 코스 모두, 하저점에서 출발하고 하저점으로 돌아옵니다</h3>
-          <p>오션뷰 창가 자리에서 식사하고, 바다와 숲을 돌고, 마지막은 대게탕과 게딱지 볶음밥으로 마무리하는 구성입니다. 단체·주말 방문이라면 출발 전에 전화로 자리와 시간을 확인해 두시면 좋습니다.</p>
+          <p>오션뷰 창가 자리에서 식사하고, 바다와 숲을 돌고, 마지막은 대게탕과 게딱지 볶음밥으로 마무리하는 구성입니다. 단체·주말 방문이라면 출발 전에 네이버 예약이나 전화로 자리와 시간을 잡아 두세요.</p>
         </div>
         <div class="basecamp-cta-actions">
+          <a class="btn btn-naver" href="https://m.place.naver.com/restaurant/1090286096/booking" target="_blank" rel="noopener noreferrer">네이버 예약</a>
           <a class="btn btn-primary" href="tel:+8250714658838">0507-1465-8838 전화</a>
           <a class="btn btn-ghost" href="https://www.google.com/maps/dir/?api=1&amp;destination=36.3859354,129.4061105" target="_blank" rel="noopener noreferrer">하저점까지 길찾기</a>
         </div>
@@ -914,6 +1034,7 @@
           <address>경북 영덕군 강구면 영덕대게로 451</address>
           <p style="margin:0 0 18px;color:#bcd7e0;font-size:15px">매일 09:00–21:00 · 라스트오더 20:30 · 매장 앞 무료 주차 20대</p>
           <div class="row">
+            <a class="btn btn-naver" href="https://m.place.naver.com/restaurant/1090286096/booking" target="_blank" rel="noopener noreferrer">네이버 예약</a>
             <a class="btn btn-primary" href="tel:+8250714658838">전화 걸기</a>
             <a class="btn btn-ghost" href="https://map.kakao.com/link/search/%EA%B2%BD%EB%B6%81%20%EC%98%81%EB%8D%95%EA%B5%B0%20%EA%B0%95%EA%B5%AC%EB%A9%B4%20%EC%98%81%EB%8D%95%EB%8C%80%EA%B2%8C%EB%A1%9C%20451" target="_blank" rel="noopener noreferrer">카카오맵 길찾기</a>
             <a class="btn btn-ghost" href="https://www.google.com/maps/dir/?api=1&amp;destination=36.3859354,129.4061105" target="_blank" rel="noopener noreferrer">구글 길찾기</a>
@@ -929,6 +1050,14 @@
           </ul>
           <p class="note">숙소·관광지의 반려동물 동반 규정은 시설마다 다릅니다. 매장 1층 애견 룸 외 장소는 방문 전에 각 시설로 확인해 주세요.</p>
         </div>
+      </div>
+
+      <div class="map-embed">
+        <iframe
+          title="이오대게 하저점 위치 지도 (경북 영덕군 강구면 영덕대게로 451)"
+          src="https://maps.google.com/maps?q=36.3859354,129.4061105&amp;hl=ko&amp;z=16&amp;output=embed"
+          width="100%" height="360" style="border:0" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        <p class="map-note">지도에 표시된 위치는 좌표(36.3859354, 129.4061105) 기준입니다. 지도 앱에서 ‘이오대게 하저점’으로 검색해도 됩니다.</p>
       </div>
     </div>
   </section>
@@ -980,7 +1109,7 @@
         <details>
           <summary>예약 없이 가도 되나요?</summary>
           <div class="a">
-            <p>예약 정책은 이 사이트에서 안내하지 않습니다. 단체·주말 방문이라면 0507-1465-8838로 미리 전화해 자리와 시간을 확인하시는 편이 안전합니다.</p>
+            <p>네이버 플레이스 ‘이오대게 하저점’ 예약 탭에서 날짜·시간을 골라 바로 확정할 수 있습니다(예약하려면 네이버 로그인이 필요합니다). 로그인이 어렵거나 단체·주말 방문이라면 0507-1465-8838로 전화해 자리와 시간을 확인하시는 편이 안전합니다.</p>
           </div>
         </details>
       </div>
@@ -1023,7 +1152,7 @@
       <div>
         <h2>바로가기</h2>
         <p style="margin:0 0 10px">
-          <a href="#courses">관광 코스 4가지</a> · <a href="#distances">명소 거리표</a><br>
+          <a href="#store-photos">매장 사진</a> · <a href="https://m.place.naver.com/restaurant/1090286096/booking" target="_blank" rel="noopener noreferrer">네이버 예약</a><br>
           <a href="#spots">명소 안내</a> · <a href="#faq">자주 묻는 질문</a>
         </p>
         <p style="margin:0">
@@ -1096,7 +1225,15 @@
         "@type": "AdministrativeArea",
         "name": "경상북도 영덕군"
       },
-      "hasMap": "https://map.kakao.com/link/search/%EA%B2%BD%EB%B6%81%20%EC%98%81%EB%8D%95%EA%B5%B0%20%EA%B0%95%EA%B5%AC%EB%A9%B4%20%EC%98%81%EB%8D%95%EB%8C%80%EA%B2%8C%EB%A1%9C%20451"
+      "hasMap": "https://map.kakao.com/link/search/%EA%B2%BD%EB%B6%81%20%EC%98%81%EB%8D%95%EA%B5%B0%20%EA%B0%95%EA%B5%AC%EB%A9%B4%20%EC%98%81%EB%8D%95%EB%8C%80%EA%B2%8C%EB%A1%9C%20451",
+      "acceptsReservations": "https://m.place.naver.com/restaurant/1090286096/booking",
+      "image": [
+        "https://bacoi-server.github.io/iodeage/images/store-parking.jpg",
+        "https://bacoi-server.github.io/iodeage/images/hall-oceanview.jpg",
+        "https://bacoi-server.github.io/iodeage/images/daege-steam.jpg",
+        "https://bacoi-server.github.io/iodeage/images/table-course.jpg",
+        "https://bacoi-server.github.io/iodeage/images/store-exterior.jpg"
+      ]
     },
     {
       "@type": "TouristTrip",
@@ -1230,7 +1367,7 @@
           "name": "예약 없이 가도 되나요?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "예약 정책은 이 사이트에서 안내하지 않습니다. 단체·주말 방문이라면 0507-1465-8838로 미리 전화해 자리와 시간을 확인하시는 편이 안전합니다."
+            "text": "네이버 플레이스 ‘이오대게 하저점’ 예약 탭에서 날짜·시간을 골라 바로 확정할 수 있습니다(예약하려면 네이버 로그인이 필요합니다). 로그인이 어렵거나 단체·주말 방문이라면 0507-1465-8838로 전화해 자리와 시간을 확인하시는 편이 안전합니다."
           }
         }
       ]
