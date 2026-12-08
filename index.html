@@ -176,8 +176,8 @@
     border-left:4px solid var(--gold);border-radius:0 10px 10px 0;padding:12px 14px;margin:16px 0 0;
   }
   .signature{display:grid;gap:10px;margin:16px 0 0;padding:0;list-style:none}
-  .signature li{display:flex;gap:10px;align-items:flex-start;font-size:15.5px}
-  .signature li::before{content:"";flex:none;width:8px;height:8px;border-radius:50%;background:var(--teal-400);margin-top:9px}
+  .signature li{display:block;position:relative;padding-left:18px;font-size:15.5px}
+  .signature li::before{content:"";position:absolute;left:0;top:9px;width:8px;height:8px;border-radius:50%;background:var(--teal-400)}
 
   /* ---------- reasons (base camp) ---------- */
   .reasons{
