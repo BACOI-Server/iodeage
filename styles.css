@@ -262,7 +262,7 @@ main{position:relative;z-index:1;background:var(--bg)}
 section.block{padding:clamp(64px,8vw,110px) 0;position:relative}
 section.block.alt{background:linear-gradient(180deg,#061520,#081b26 60%,#061520)}
 
-.sec-head{max-width:66ch;margin:0 0 clamp(28px,4vw,44px)}
+.sec-head{max-width:min(100%,800px);margin:0 0 clamp(28px,4vw,44px)}
 .sec-tag{
   display:flex;align-items:center;gap:10px;
   font-size:12px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;
@@ -271,7 +271,7 @@ section.block.alt{background:linear-gradient(180deg,#061520,#081b26 60%,#061520)
 .sec-tag::after{content:"";flex:0 0 40px;height:1px;background:currentColor;opacity:.55}
 h2{font-size:clamp(1.55rem,3.3vw,2.5rem);line-height:1.26;letter-spacing:-.03em;margin:0 0 14px;font-weight:900;color:#fff;text-wrap:balance}
 h3{font-size:clamp(1.1rem,1.9vw,1.35rem);line-height:1.42;letter-spacing:-.02em;margin:0 0 10px;font-weight:800;color:#fff}
-.sec-head p{margin:0;color:var(--ink-soft);font-size:clamp(15px,1.4vw,16.5px)}
+.sec-head p{margin:0;color:var(--ink-soft);font-size:clamp(15px,1.4vw,16.5px);max-width:62ch}
 p{margin:0 0 1em}
 p:last-child{margin-bottom:0}
 
@@ -369,7 +369,7 @@ body.qa .reveal{opacity:1;transform:none}
 .scene-veil{position:absolute;inset:0;z-index:-1;pointer-events:none}
 
 .scene--table{background:#04121a}
-.scene--table .scene-bg img{object-position:50% 42%;filter:saturate(.85) brightness(.55) blur(2px);transform:scale(1.04)}
+.scene--table .scene-bg img{object-position:50% 38%;filter:saturate(.9) brightness(.72) blur(1.5px);transform:scale(1.04)}
 .scene--table .scene-veil{
   background:
     radial-gradient(120% 80% at 78% 30%,rgba(255,178,110,.16),transparent 60%),
@@ -437,11 +437,11 @@ body.qa .reveal{opacity:1;transform:none}
    SCENE 3 — 밤의 하저리 · 예약
    ========================================================================== */
 .scene--night{background:#020a10;min-height:min(88vh,760px);display:flex;align-items:center}
-.scene--night .scene-bg img{object-position:50% 46%;filter:brightness(.62) saturate(1.02)}
+.scene--night .scene-bg img{object-position:62% 50%;filter:brightness(.72) saturate(1.02)}
 .scene--night .scene-veil{
   background:
-    linear-gradient(100deg,rgba(2,9,14,.94) 0%,rgba(2,9,14,.8) 42%,rgba(2,9,14,.42) 68%,rgba(2,9,14,.55) 100%),
-    linear-gradient(180deg,rgba(4,13,21,.9) 0%,rgba(2,9,14,.25) 26%,rgba(2,9,14,.2) 62%,rgba(4,13,21,.96) 100%);
+    linear-gradient(100deg,rgba(2,9,14,.92) 0%,rgba(2,9,14,.74) 40%,rgba(2,9,14,.3) 66%,rgba(2,9,14,.45) 100%),
+    linear-gradient(180deg,#040d15 0%,rgba(2,9,14,.45) 9%,rgba(2,9,14,.12) 26%,rgba(2,9,14,.14) 60%,rgba(4,13,21,.9) 92%,#040d15 100%);
 }
 .bokeh{position:absolute;inset:0;z-index:-1;pointer-events:none;overflow:hidden}
 .bokeh i{
