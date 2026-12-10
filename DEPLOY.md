@@ -5,19 +5,26 @@
 
 ---
 
-## 0. 배포 상태 (2026-12-08)
+## 0. 배포 상태 (2026-12-10)
 
 | 항목 | 상태 |
 |---|---|
 | 저장소 | https://github.com/BACOI-Server/iodeage (PUBLIC) |
-| 브랜치 | `main` · 커밋 `3f91a63` → 현재 |
-| 업로드된 파일 | `index.html`, `images/` (사진 8장 + `og-image.jpg`), `robots.txt`, `.nojekyll`, `DEPLOY.md` |
+| 브랜치 | `main` · 커밋 `d1cff35` → 현재 |
+| 업로드된 파일 | `index.html`, `styles.css`, `app.js`, `assets/scene/` (히어로 배경 2장, webp), `images/` (사진 8장 + `og-image.jpg` + `images/scene/` 사본 4장), `robots.txt`, `.nojekyll`, `DEPLOY.md` |
 | GitHub Pages | **아직 꺼짐** — 저장소 Settings → Pages에서 직접 켜야 함(Pickle의 GitHub 앱에 Pages 권한이 없어 API로 켜지지 않음) |
 | 목표 주소 | `https://bacoi-server.github.io/iodeage/` (Pages 켠 뒤) |
 | canonical / og:url | 현재 github.io 주소로 지정. **도메인 연결 후 `https://xn--o79aj6jjhi37d.kr/`로 바꿀 것** |
 | CNAME 파일 | 없음 (도메인 연결 전에는 넣지 않음) |
 
 사진은 `images/` 폴더의 상대 경로로 불러옵니다. 사진을 바꿀 때는 파일명을 유지하거나 `index.html`의 `src`도 함께 고쳐야 합니다.
+
+### 2.5D 패럴랙스 개편 (2026-12-10)
+
+- 첫 화면은 `assets/scene/dawn-coast.webp`(배경) + `dawn-waves.webp`(파도) 두 장을 층으로 쌓고, 스크롤·마우스 이동에 따라 층마다 다른 속도로 움직입니다. 배경 2장은 생성 이미지(일러스트)이고, 매장·음식 사진 8장은 실제 촬영본 그대로입니다.
+- 화면 폭 760px 이하에서는 히어로 길이와 헤더를 줄이고, 마우스 기울임 효과는 끕니다. `prefers-reduced-motion`이 켜진 기기에서는 움직임이 멈춥니다.
+- 확인용 주소 파라미터: `?p=0`~`?p=1`(히어로 진행도 고정), `?screenshot=1`(모든 등장 효과 즉시 표시), `?reducedMotion=1`(모션 끔).
+- 사진 세 장(`store-exterior`, `store-night`, `table-course`)은 원본 위아래 흰 여백을 잘라낸 사본(`images/scene/*-wide.jpg`)을 화면에 씁니다. 원본은 `images/`에 그대로 있습니다.
 
 ---
 
