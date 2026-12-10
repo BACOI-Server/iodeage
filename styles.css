@@ -194,15 +194,6 @@ dialog.toc::backdrop{background:rgba(2,8,12,.72);backdrop-filter:blur(4px)}
   background:linear-gradient(to bottom,rgba(6,21,32,.55) 0%,rgba(6,21,32,.22) 38%,rgba(4,13,21,.55) 100%);
   mix-blend-mode:multiply;
 }
-.layer.near{
-  inset:auto -6% -14% -6%;height:46%;z-index:3;
-  -webkit-mask-image:linear-gradient(to bottom,transparent 0%,rgba(0,0,0,.55) 38%,#000 72%);
-  mask-image:linear-gradient(to bottom,transparent 0%,rgba(0,0,0,.55) 38%,#000 72%);
-}
-.layer.near img{
-  width:100%;height:100%;object-fit:cover;object-position:50% 30%;
-  transform:scale(1.55);filter:blur(2.4px) brightness(.62) saturate(.9);
-}
 .layer.hero-copy{z-index:6;display:flex;align-items:center}
 
 .layer.scrim{
@@ -255,7 +246,6 @@ h1.cover em{font-style:normal;color:var(--gold);display:inline-block}
 .hero-facts span{font-size:15.5px;font-weight:700;color:#fff;letter-spacing:-.01em}
 
 @media (max-width:760px){
-  .layer.near{height:38%}
   .hero-copy .wrap{padding-bottom:clamp(200px,25vh,270px);padding-top:80px}
   .hero-facts{grid-template-columns:repeat(2,1fr)}
   .hero-facts li{padding:11px 16px}
