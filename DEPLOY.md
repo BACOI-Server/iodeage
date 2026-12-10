@@ -10,7 +10,7 @@
 | 항목 | 상태 |
 |---|---|
 | 저장소 | https://github.com/BACOI-Server/iodeage (PUBLIC) |
-| 브랜치 | `main` · 커밋 `d1cff35` → 현재 |
+| 브랜치 | `main` · 커밋 `383cda8` → 현재 |
 | 업로드된 파일 | `index.html`, `styles.css`, `app.js`, `assets/scene/` (히어로 배경 2장, webp), `images/` (사진 8장 + `og-image.jpg` + `images/scene/` 사본 4장), `robots.txt`, `.nojekyll`, `DEPLOY.md` |
 | GitHub Pages | **아직 꺼짐** — 저장소 Settings → Pages에서 직접 켜야 함(Pickle의 GitHub 앱에 Pages 권한이 없어 API로 켜지지 않음) |
 | 목표 주소 | `https://bacoi-server.github.io/iodeage/` (Pages 켠 뒤) |
