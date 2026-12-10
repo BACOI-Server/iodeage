@@ -10,7 +10,7 @@
 | 항목 | 상태 |
 |---|---|
 | 저장소 | https://github.com/BACOI-Server/iodeage (PUBLIC) |
-| 브랜치 | `main` · 2026-12-10 반영분 |
+| 브랜치 | `main` · 2026-12-10 반영분 (방송 소개 섹션 포함) |
 | 업로드된 파일 | `index.html`, `styles.css`, `app.js`, `assets/scene/` (히어로 배경 2장, webp), `images/` (사진 8장 + `og-image.jpg` + `images/scene/` 사본 4장), `robots.txt`, `.nojekyll`, `DEPLOY.md` |
 | GitHub Pages | **아직 꺼짐** — 저장소 Settings → Pages에서 직접 켜야 함(Pickle의 GitHub 앱에 Pages 권한이 없어 API로 켜지지 않음) |
 | 목표 주소 | `https://bacoi-server.github.io/iodeage/` (Pages 켠 뒤) |
@@ -25,6 +25,12 @@
 - 화면 폭 760px 이하에서는 히어로 길이와 헤더를 줄이고, 마우스 기울임 효과는 끕니다. `prefers-reduced-motion`이 켜진 기기에서는 움직임이 멈춥니다.
 - 확인용 주소 파라미터: `?p=0`~`?p=1`(히어로 진행도 고정), `?screenshot=1`(모든 등장 효과 즉시 표시), `?reducedMotion=1`(모션 끔).
 - 사진 세 장(`store-exterior`, `store-night`, `table-course`)은 원본 위아래 흰 여백을 잘라낸 사본(`images/scene/*-wide.jpg`)을 화면에 씁니다. 원본은 `images/`에 그대로 있습니다.
+
+### 방송 소개 섹션 (2026-12-10)
+
+- `#broadcast` 섹션에 ootb STUDIO 《인기 맛집》 시즌2 1화(곽범 영덕 편, 2026-10-02 공개) 하이라이트를 넣었습니다. 방송 카드·방송 정보·실제 멘트 인용·스페셜물회 구성으로 구성했습니다.
+- 영상은 사이트에 직접 올리지 않고 유튜브 공식 링크(`t=521s`, 8분 41초)로만 연결합니다. 카드와 버튼 모두 새 창으로 열립니다.
+- 방송 내용의 근거는 유튜브 영상 자막과 설명란입니다. 가격은 방송 화면 그래픽에 나오더라도 사이트 원칙대로 적지 않았습니다.
 
 ---
 
