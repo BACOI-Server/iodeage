@@ -23,7 +23,7 @@
 <meta name="twitter:image" content="https://bacoi-server.github.io/iodeage/images/og-image.jpg">
 <meta name="theme-color" content="#040d15">
 <link rel="stylesheet" href="styles.css">
-<link rel="preload" as="image" href="assets/scene/dawn-far.webp" type="image/webp">
+<link rel="preload" as="image" href="assets/scene/dawn-coast.webp" type="image/webp">
 <noscript><style>.reveal{opacity:1 !important;transform:none !important}</style></noscript>
 </head>
 <body>
@@ -76,51 +76,17 @@
     <div class="stage">
 
       <div class="layer sky" data-speed="0.10">
-        <img src="assets/scene/dawn-far.webp" width="1672" height="941" fetchpriority="high"
-             alt="새벽 동해 바다와 수평선을 표현한 일러스트 배경">
+        <img src="assets/scene/dawn-coast.webp" width="1672" height="941" fetchpriority="high"
+             alt="새벽 동해 바다와 방파제, 등대를 표현한 일러스트 배경">
       </div>
 
       <div class="layer sun" data-speed="0.16" aria-hidden="true"></div>
 
-      <div class="layer gulls" data-speed="0.34" aria-hidden="true">
-        <svg viewBox="0 0 600 200" fill="none" stroke="currentColor" stroke-linecap="round">
-          <g stroke-width="3.2"><path d="M60 62q13-12 26 0"/><path d="M86 62q13-12 26 0"/></g>
-          <g stroke-width="2.6"><path d="M252 32q10-9 20 0"/><path d="M272 32q10-9 20 0"/></g>
-          <g stroke-width="3"><path d="M402 88q15-14 30 0"/><path d="M432 88q15-14 30 0"/></g>
-          <g stroke-width="2.4"><path d="M506 42q9-8 18 0"/><path d="M524 42q9-8 18 0"/></g>
-          <g stroke-width="2.8"><path d="M172 124q12-11 24 0"/><path d="M196 124q12-11 24 0"/></g>
-        </svg>
-      </div>
-
-      <div class="layer jetty" data-speed="0.07" aria-hidden="true">
-        <svg viewBox="0 0 600 220" preserveAspectRatio="xMinYMax meet">
-          <defs>
-            <radialGradient id="beacon" cx="50%" cy="50%" r="50%">
-              <stop offset="0%" stop-color="#ffe0ab" stop-opacity=".95"/>
-              <stop offset="45%" stop-color="#ffbe73" stop-opacity=".45"/>
-              <stop offset="100%" stop-color="#ffbe73" stop-opacity="0"/>
-            </radialGradient>
-          </defs>
-          <path fill="currentColor" d="M0 220V158c58-8 118-13 198-16l230-9c40-2 72-3 92-3v90z"/>
-          <path fill="none" stroke="#e9bb6d" stroke-opacity=".22" stroke-width="1.6"
-                d="M0 158c58-8 118-13 198-16l230-9c40-2 72-3 92-3"/>
-          <path fill="currentColor" d="M505 129l3-57h16l3 57z"/>
-          <path fill="currentColor" d="M501 73l12-14 13 14z"/>
-          <circle cx="514" cy="68" r="16" fill="url(#beacon)"/>
-          <g fill="currentColor">
-            <ellipse cx="70" cy="146" rx="21" ry="15"/>
-            <ellipse cx="108" cy="150" rx="17" ry="12"/>
-            <ellipse cx="142" cy="147" rx="14" ry="10"/>
-            <ellipse cx="176" cy="151" rx="12" ry="9"/>
-          </g>
-          <g fill="none" stroke="#e9bb6d" stroke-opacity=".12" stroke-width="1.4">
-            <path d="M70 133c10-4 18 2 20 12"/>
-            <path d="M108 139c8-3 15 2 16 10"/>
-          </g>
-        </svg>
-      </div>
-
       <div class="layer waves" data-speed="0.18" aria-hidden="true">
+        <img src="assets/scene/dawn-waves.jpg" width="1672" height="941" alt="">
+      </div>
+
+      <div class="layer near" data-speed="0.85" aria-hidden="true">
         <img src="assets/scene/dawn-waves.jpg" width="1672" height="941" alt="">
       </div>
 
@@ -147,22 +113,6 @@
             <a class="btn btn-ghost" href="#courses">코스 4가지 보기</a>
           </div>
         </div>
-      </div>
-
-      <div class="layer foam" data-speed="0.9" aria-hidden="true">
-        <svg viewBox="0 0 1600 320" preserveAspectRatio="none">
-          <g fill="none" stroke="#dff2f6" stroke-linecap="round">
-            <path stroke-opacity=".30" stroke-width="2.2" d="M-40 250c120-26 220 14 340 4s190-34 310-18 200 40 320 24 220-40 360-26 240 30 340 18"/>
-            <path stroke-opacity=".20" stroke-width="1.6" d="M-60 292c140-30 240 10 360 2s200-30 320-12 210 36 330 22 220-34 350-22 250 26 350 16"/>
-            <path stroke-opacity=".14" stroke-width="1.4" d="M-30 208c110-20 210 12 320 2s200-28 320-12 210 32 330 18 210-30 350-20 240 24 340 14"/>
-          </g>
-          <g fill="#eaf7fa">
-            <circle cx="210" cy="262" r="2.4" opacity=".22"/><circle cx="248" cy="268" r="1.6" opacity=".18"/>
-            <circle cx="640" cy="256" r="2.2" opacity=".2"/><circle cx="690" cy="264" r="1.4" opacity=".16"/>
-            <circle cx="1080" cy="258" r="2.6" opacity=".22"/><circle cx="1130" cy="266" r="1.6" opacity=".16"/>
-            <circle cx="1440" cy="252" r="2" opacity=".18"/>
-          </g>
-        </svg>
       </div>
 
       <div class="layer grain" aria-hidden="true"></div>
