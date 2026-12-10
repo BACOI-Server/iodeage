@@ -29,10 +29,13 @@
      header
   ------------------------------------------------------------------ */
   var header = document.querySelector('.site-header');
+  var totop = document.querySelector('.totop');
   function updateHeader(y) {
-    if (!header) return;
-    header.classList.toggle('is-visible', y > 40);
-    header.classList.toggle('is-solid', y > Math.min(360, window.innerHeight * 0.5));
+    if (header) {
+      header.classList.toggle('is-visible', y > 40);
+      header.classList.toggle('is-solid', y > Math.min(360, window.innerHeight * 0.5));
+    }
+    if (totop) totop.classList.toggle('is-on', y > window.innerHeight * 0.9);
   }
 
   /* 목차 dialog */

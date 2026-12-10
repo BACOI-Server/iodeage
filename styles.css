@@ -246,6 +246,12 @@ h1.cover em{font-style:normal;color:var(--gold);display:inline-block}
 .hero-facts span{font-size:15.5px;font-weight:700;color:#fff;letter-spacing:-.01em}
 
 @media (max-width:760px){
+  .cine{height:172vh}
+  .brand small{display:none}
+  .brand span{font-size:15.5px}
+  .head-actions{gap:6px}
+  .btn-sm{padding:9px 13px;font-size:13px}
+  .nav-toggle{padding:9px 12px;font-size:13px}
   .hero-copy .wrap{padding-bottom:clamp(200px,25vh,270px);padding-top:80px}
   .hero-facts{grid-template-columns:repeat(2,1fr)}
   .hero-facts li{padding:11px 16px}
@@ -665,10 +671,13 @@ footer strong{color:#fff}
 
 .totop{
   position:fixed;right:16px;bottom:16px;z-index:70;
+  opacity:0;pointer-events:none;transform:translateY(8px);
+  transition:opacity .3s ease,transform .3s ease,background .18s ease;
   background:rgba(234,106,76,.94);color:#fff;text-decoration:none;font-weight:800;font-size:13.5px;
   padding:11px 15px;border-radius:999px;box-shadow:0 10px 26px rgba(0,0,0,.42);
   backdrop-filter:blur(6px);
 }
+.totop.is-on{opacity:1;pointer-events:auto;transform:none}
 .totop:hover{background:var(--coral-deep);color:#fff}
 
 /* ==========================================================================
