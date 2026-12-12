@@ -9,6 +9,7 @@
 <meta name="author" content="이오대게 하저점">
 <meta name="robots" content="index,follow">
 <link rel="canonical" href="https://bacoi-server.github.io/iodeage/">
+<link rel="alternate" type="text/plain" href="https://bacoi-server.github.io/iodeage/llms.txt" title="AI 요약용 안내문(llms.txt)">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="영덕대게.kr">
 <meta property="og:title" content="영덕대게.kr | 이오대게 하저점에서 출발하는 영덕 관광 코스 4가지">
@@ -945,11 +946,21 @@
   "@context": "https://schema.org",
   "@graph": [
     {
+      "@type": "WebPage",
+      "@id": "https://bacoi-server.github.io/iodeage/#webpage",
+      "url": "https://bacoi-server.github.io/iodeage/",
+      "name": "영덕대게.kr | 이오대게 하저점에서 출발하는 영덕 관광 코스 4가지",
+      "inLanguage": "ko-KR",
+      "dateModified": "2026-12-12",
+      "about": { "@id": "https://bacoi-server.github.io/iodeage/#restaurant" },
+      "isPartOf": { "@id": "https://bacoi-server.github.io/iodeage/#restaurant" }
+    },
+    {
       "@type": "Restaurant",
-      "@id": "https://xn--o79aj6jjhi37d.kr/#restaurant",
+      "@id": "https://bacoi-server.github.io/iodeage/#restaurant",
       "name": "이오대게 하저점",
       "alternateName": ["영덕강구항대게맛집 이오 하저점", "이오대게"],
-      "url": "https://xn--o79aj6jjhi37d.kr/",
+      "url": "https://bacoi-server.github.io/iodeage/",
       "description": "경북 영덕군 강구면 영덕대게로 451에 있는 대게 전문 식당. 살얼음 대게회, 훈연 대게다리 치즈버터구이, 모차렐라 대게다리 튀김, 대게찜으로 이어지는 4종 코스와 이오물회, 수제 이오돈가스를 낸다. 매장 앞 무료 주차 20대, 1층 애견 전용 룸, 블루 앤 화이트 통창 오션뷰.",
       "telephone": "+82-507-1465-8838",
       "servesCuisine": ["대게", "해산물", "한식"],
@@ -1002,15 +1013,77 @@
         "https://bacoi-server.github.io/iodeage/images/daege-steam.jpg",
         "https://bacoi-server.github.io/iodeage/images/table-course.jpg",
         "https://bacoi-server.github.io/iodeage/images/store-exterior.jpg"
-      ]
+      ],
+      "sameAs": [
+        "https://m.place.naver.com/restaurant/1090286096/home",
+        "https://iocrab-bacoi.blogspot.com/",
+        "https://www.youtube.com/watch?v=Ol_fROSTGpo"
+      ],
+      "hasMenu": {
+        "@type": "Menu",
+        "name": "이오대게 하저점 메뉴",
+        "inLanguage": "ko",
+        "hasMenuSection": [
+          {
+            "@type": "MenuSection",
+            "name": "대게 4종 코스",
+            "description": "살얼음 대게회 → 훈연 대게다리 치즈버터구이 → 모차렐라 대게다리 튀김 → 대게찜 순서에 게딱지 내장볶음밥과 대게탕(라면사리)이 따르는 코스",
+            "hasMenuItem": [
+              { "@type": "MenuItem", "name": "빙수 대게회", "description": "살얼음 베이스 위에 올린 대게회" },
+              { "@type": "MenuItem", "name": "꽃 대게회", "description": "살얼음 베이스에 꽃 모양으로 담은 대게회" },
+              { "@type": "MenuItem", "name": "훈연 대게다리 치즈버터구이", "description": "훈연한 대게다리에 치즈버터를 올리고 직화 토치로 마무리" },
+              { "@type": "MenuItem", "name": "모차렐라 대게다리 튀김", "description": "모차렐라 치즈와 습식 빵가루를 쓴 대게다리 튀김" },
+              { "@type": "MenuItem", "name": "대게찜", "description": "찐 대게" },
+              { "@type": "MenuItem", "name": "게딱지 내장볶음밥", "description": "게딱지에 담아 낸 내장 볶음밥" },
+              { "@type": "MenuItem", "name": "대게탕", "description": "라면사리를 곁들여 마무리하는 대게탕" }
+            ]
+          },
+          {
+            "@type": "MenuSection",
+            "name": "단품·식사",
+            "hasMenuItem": [
+              { "@type": "MenuItem", "name": "이오물회(곽범물회)", "description": "고추장 베이스 특제 살얼음 육수의 물회" },
+              { "@type": "MenuItem", "name": "회덮밥" },
+              { "@type": "MenuItem", "name": "홍게게장정식" },
+              { "@type": "MenuItem", "name": "홍게탕", "description": "무·콩나물·대파 베이스의 시원한 국물" },
+              { "@type": "MenuItem", "name": "수제 이오돈가스", "description": "수제 등심 돈가스" }
+            ]
+          },
+          {
+            "@type": "MenuSection",
+            "name": "포장(테이크아웃)",
+            "description": "전 부위 손질·컷팅 포장. 대게 본품 + 대게탕 + 게딱지 볶음밥 + 이오물회 구성"
+          }
+        ]
+      },
+      "potentialAction": {
+        "@type": "ReserveAction",
+        "name": "네이버 예약",
+        "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": "https://m.place.naver.com/restaurant/1090286096/booking",
+          "inLanguage": "ko-KR",
+          "actionPlatform": ["http://schema.org/DesktopWebPlatform", "http://schema.org/MobileWebPlatform"]
+        },
+        "result": { "@type": "FoodEstablishmentReservation", "name": "이오대게 하저점 예약" }
+      },
+      "subjectOf": {
+        "@type": "VideoObject",
+        "name": "ootb STUDIO 《인기 맛집》 시즌2 1화 곽범 영덕 편",
+        "description": "ootb STUDIO가 영덕 지역 맛집을 소개한 영상. 이오대게 하저점이 영덕 1위로 소개되고 대표 메뉴 곽범물회가 나온다.",
+        "uploadDate": "2026-10-02",
+        "duration": "PT34M5S",
+        "url": "https://www.youtube.com/watch?v=Ol_fROSTGpo",
+        "embedUrl": "https://www.youtube.com/embed/Ol_fROSTGpo?start=521"
+      }
     },
     {
       "@type": "TouristTrip",
-      "@id": "https://xn--o79aj6jjhi37d.kr/#course-1",
+      "@id": "https://bacoi-server.github.io/iodeage/#course-1",
       "name": "부모님 모시고 오션뷰 반나절 코스",
       "description": "이오대게 하저점에서 점심을 먹고 하저해수욕장 백사장, 영덕 해맞이공원과 창포말등대를 도는 약 3시간 30분 코스. 걷는 구간이 평지 위주이고 모든 이동이 차로 10분 안쪽이다.",
       "touristType": ["부모님과 함께", "어르신 동반", "당일치기"],
-      "provider": { "@id": "https://xn--o79aj6jjhi37d.kr/#restaurant" },
+      "provider": { "@id": "https://bacoi-server.github.io/iodeage/#restaurant" },
       "itinerary": {
         "@type": "ItemList",
         "numberOfItems": 4,
@@ -1024,11 +1097,11 @@
     },
     {
       "@type": "TouristTrip",
-      "@id": "https://xn--o79aj6jjhi37d.kr/#course-2",
+      "@id": "https://bacoi-server.github.io/iodeage/#course-2",
       "name": "아이와 함께 바다 위 산책로와 전시관 코스",
       "description": "이오대게 하저점에서 점심을 먹고 삼사해상공원 해양산책로, 영덕어촌민속전시관, 강구항과 영덕대게거리를 도는 약 4시간 가족 코스.",
       "touristType": ["가족", "아이 동반"],
-      "provider": { "@id": "https://xn--o79aj6jjhi37d.kr/#restaurant" },
+      "provider": { "@id": "https://bacoi-server.github.io/iodeage/#restaurant" },
       "itinerary": {
         "@type": "ItemList",
         "numberOfItems": 5,
@@ -1043,11 +1116,11 @@
     },
     {
       "@type": "TouristTrip",
-      "@id": "https://xn--o79aj6jjhi37d.kr/#course-3",
+      "@id": "https://bacoi-server.github.io/iodeage/#course-3",
       "name": "반려견과 함께 바다와 숲 코스",
       "description": "1층 애견 전용 룸이 있는 이오대게 하저점에서 식사하고, 하저해수욕장, 영덕 해맞이공원, 벌영리 메타세쿼이아 길을 도는 약 4시간 30분 반려동물 동반 코스.",
       "touristType": ["반려동물 동반", "야외"],
-      "provider": { "@id": "https://xn--o79aj6jjhi37d.kr/#restaurant" },
+      "provider": { "@id": "https://bacoi-server.github.io/iodeage/#restaurant" },
       "itinerary": {
         "@type": "ItemList",
         "numberOfItems": 5,
@@ -1062,11 +1135,11 @@
     },
     {
       "@type": "TouristTrip",
-      "@id": "https://xn--o79aj6jjhi37d.kr/#course-4",
+      "@id": "https://bacoi-server.github.io/iodeage/#course-4",
       "name": "팔각산 트레킹과 해안 드라이브 코스",
       "description": "오전에 팔각산 8봉 원점회귀(4.5km, 2시간 30분~3시간)를 걷고, 이오대게 하저점에서 늦은 점심을 먹은 뒤 해맞이공원과 고래불해수욕장으로 이어지는 하루 코스.",
       "touristType": ["산행", "드라이브", "하루 일정"],
-      "provider": { "@id": "https://xn--o79aj6jjhi37d.kr/#restaurant" },
+      "provider": { "@id": "https://bacoi-server.github.io/iodeage/#restaurant" },
       "itinerary": {
         "@type": "ItemList",
         "numberOfItems": 5,
@@ -1081,7 +1154,7 @@
     },
     {
       "@type": "FAQPage",
-      "@id": "https://xn--o79aj6jjhi37d.kr/#faq",
+      "@id": "https://bacoi-server.github.io/iodeage/#faq",
       "mainEntity": [
         {
           "@type": "Question",
