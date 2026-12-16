@@ -24,15 +24,19 @@
 <meta name="twitter:image" content="https://bacoi-server.github.io/iodeage/images/og-image.jpg">
 <meta name="theme-color" content="#040d15">
 <link rel="stylesheet" href="styles.css">
+<script>
+(function(){var d=document.documentElement;try{var q=new URLSearchParams(location.search).get("lang");var s=q||localStorage.getItem("iodeage-lang")||"";var n=(navigator.languages&&navigator.languages[0])||navigator.language||"";var l=String(s||n).toLowerCase();var bot=/bot|crawl|spider|slurp|googlebot|bingbot|yandex|duckduck|baiduspider|lighthouse/i.test(navigator.userAgent||"");if(!bot&&l&&l.indexOf("ko")!==0){d.classList.add("i18n-pending");setTimeout(function(){d.classList.remove("i18n-pending");},2500);}}catch(e){}})();
+</script>
+<script src="i18n.js" defer></script>
 <link rel="preload" as="image" href="assets/scene/dawn-coast.webp" type="image/webp">
 <noscript><style>.reveal{opacity:1 !important;transform:none !important}</style></noscript>
 </head>
 <body>
-<a class="skip" href="#main">본문으로 바로 가기</a>
+<a class="skip" href="#main" data-i18n="t001">본문으로 바로 가기</a>
 
 <header class="site-header" id="site-header">
   <div class="wrap">
-    <a class="brand" href="#top" aria-label="영덕대게.kr 처음으로">
+    <a class="brand" href="#top" aria-label="영덕대게.kr 처음으로" data-i18n-aria-label="a001">
       <svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
         <path d="M2 24c3 0 3-3 6-3s3 3 6 3 3-3 6-3 3 3 6 3 3-3 6-3" fill="none" stroke="#5ec8c4" stroke-width="2.4" stroke-linecap="round"/>
         <path d="M2 30c3 0 3-3 6-3s3 3 6 3 3-3 6-3 3 3 6 3 3-3 6-3" fill="none" stroke="#2f7d8c" stroke-width="2.4" stroke-linecap="round"/>
@@ -42,12 +46,31 @@
         <circle cx="13" cy="11" r="1.5" fill="#fff"/>
         <circle cx="19" cy="11" r="1.5" fill="#fff"/>
       </svg>
-      <span>영덕대게.kr<small>이오대게 하저점 · 영덕 관광 코스</small></span>
+      <span>영덕대게.kr<small data-i18n="t002">이오대게 하저점 · 영덕 관광 코스</small></span>
     </a>
     <div class="head-actions">
-      <a class="btn btn-sm btn-ghost" href="tel:+8250714658838">전화</a>
-      <a class="btn btn-sm btn-naver" href="https://m.place.naver.com/restaurant/1090286096/booking" target="_blank" rel="noopener noreferrer">예약</a>
-      <button class="nav-toggle" type="button" data-open-toc aria-expanded="false" aria-controls="toc">
+      <div class="lang-picker">
+        <button class="lang-btn" type="button" aria-haspopup="listbox" aria-expanded="false" aria-controls="lang-menu" aria-label="Language: 한국어">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 3.9 5.6 3.9 9s-1.3 6.4-3.9 9c-2.6-2.6-3.9-5.6-3.9-9S9.4 5.6 12 3z"/></svg>
+          <span class="lang-code">KO</span><span class="lang-caret" aria-hidden="true">▾</span>
+        </button>
+        <ul class="lang-menu" id="lang-menu" role="listbox" aria-label="Language">
+          <li><button type="button" role="option" data-lang="ko" aria-selected="true">한국어</button></li>
+          <li><button type="button" role="option" data-lang="en" aria-selected="false">English</button></li>
+          <li><button type="button" role="option" data-lang="ja" aria-selected="false">日本語</button></li>
+          <li><button type="button" role="option" data-lang="zh-Hans" aria-selected="false">简体中文</button></li>
+          <li><button type="button" role="option" data-lang="zh-Hant" aria-selected="false">繁體中文</button></li>
+          <li><button type="button" role="option" data-lang="vi" aria-selected="false">Tiếng Việt</button></li>
+          <li><button type="button" role="option" data-lang="th" aria-selected="false">ไทย</button></li>
+          <li><button type="button" role="option" data-lang="id" aria-selected="false">Bahasa Indonesia</button></li>
+          <li><button type="button" role="option" data-lang="ms" aria-selected="false">Bahasa Melayu</button></li>
+          <li><button type="button" role="option" data-lang="tl" aria-selected="false">Filipino</button></li>
+          <li><button type="button" role="option" data-lang="ru" aria-selected="false">Русский</button></li>
+        </ul>
+      </div>
+      <a class="btn btn-sm btn-ghost" href="tel:+8250714658838" data-i18n="t003">전화</a>
+      <a class="btn btn-sm btn-naver" href="https://m.place.naver.com/restaurant/1090286096/booking" target="_blank" rel="noopener noreferrer" data-i18n="t004">예약</a>
+      <button class="nav-toggle" type="button" data-open-toc aria-expanded="false" aria-controls="toc" data-i18n="t005">
         <span class="bars" aria-hidden="true"><i></i><i></i><i></i></span>목차
       </button>
     </div>
@@ -56,20 +79,20 @@
 
 <dialog class="toc" id="toc" aria-labelledby="toc-title">
   <div class="toc-head">
-    <h2 id="toc-title">이오대게 하저점 안내</h2>
-    <button class="toc-close" type="button" data-close-toc aria-label="목차 닫기">×</button>
+    <h2 id="toc-title" data-i18n="t006">이오대게 하저점 안내</h2>
+    <button class="toc-close" type="button" data-close-toc aria-label="목차 닫기" data-i18n-aria-label="a002">×</button>
   </div>
   <ul>
-    <li><a href="#store">매장 정보</a></li>
-    <li><a href="#broadcast">방송 소개</a></li>
-    <li><a href="#store-photos">매장 사진</a></li>
-    <li><a href="#courses">관광 코스 4가지</a></li>
-    <li><a href="#distances">명소 거리</a></li>
-    <li><a href="#spots">명소 안내</a></li>
-    <li><a href="#book">예약 안내</a></li>
-    <li><a href="#directions">오시는 길</a></li>
-    <li><a href="#faq">자주 묻는 질문</a></li>
-    <li><a href="#sources">정보 기준</a></li>
+    <li data-i18n="t007"><a href="#store">매장 정보</a></li>
+    <li data-i18n="t008"><a href="#broadcast">방송 소개</a></li>
+    <li data-i18n="t009"><a href="#store-photos">매장 사진</a></li>
+    <li data-i18n="t010"><a href="#courses">관광 코스 4가지</a></li>
+    <li data-i18n="t011"><a href="#distances">명소 거리</a></li>
+    <li data-i18n="t012"><a href="#spots">명소 안내</a></li>
+    <li data-i18n="t013"><a href="#book">예약 안내</a></li>
+    <li data-i18n="t014"><a href="#directions">오시는 길</a></li>
+    <li data-i18n="t015"><a href="#faq">자주 묻는 질문</a></li>
+    <li data-i18n="t016"><a href="#sources">정보 기준</a></li>
   </ul>
 </dialog>
 
@@ -79,7 +102,7 @@
 
       <div class="layer sky" data-speed="0.10">
         <img src="assets/scene/dawn-coast.webp" width="1672" height="941" fetchpriority="high"
-             alt="새벽 동해 바다와 방파제, 등대를 표현한 일러스트 배경">
+             alt="새벽 동해 바다와 방파제, 등대를 표현한 일러스트 배경" data-i18n-alt="a003">
       </div>
 
       <div class="layer sun" data-speed="0.16" aria-hidden="true"></div>
@@ -93,8 +116,8 @@
       <div class="layer hero-copy" data-speed="0.22">
         <div class="wrap">
           <p class="eyebrow">Yeongdeok · Ganggu-myeon</p>
-          <h1 class="cover" id="hero-title">대게 한 상 다음에,<br><em>바다와 숲으로</em> 이어지는 영덕</h1>
-          <p class="lead">
+          <h1 class="cover" id="hero-title" data-i18n="t017">대게 한 상 다음에,<br><em>바다와 숲으로</em> 이어지는 영덕</h1>
+          <p class="lead" data-i18n="t018">
             경북 영덕군 강구면 영덕대게로 451, <strong>이오대게 하저점</strong>을 기준점으로 다시 짠 영덕 관광 코스 4가지입니다.
             하저해수욕장은 차로 1분, 해맞이공원은 10분, 벌영리 메타세쿼이아 길은 25분, 팔각산은 37분.
             이동 시간은 모두 실제 도로 조회값으로 넣었습니다.
@@ -108,7 +131,7 @@
               <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M4 4h16a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-7l-5 4v-4H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zm3 4v5h2V9.9L12.3 13H14V8h-2v3.1L8.7 8H7z"/></svg>
               네이버 예약
             </a>
-            <a class="btn btn-ghost" href="#courses">코스 4가지 보기</a>
+            <a class="btn btn-ghost" href="#courses" data-i18n="t019">코스 4가지 보기</a>
           </div>
         </div>
       </div>
@@ -116,83 +139,97 @@
       <div class="layer grain" aria-hidden="true"></div>
 
       <ul class="hero-facts">
-        <li><b>영업시간</b><span>09:00 – 21:00</span></li>
-        <li><b>라스트오더</b><span>20:30</span></li>
-        <li><b>주차</b><span>매장 앞 무료 20대</span></li>
-        <li><b>반려동물</b><span>1층 애견 전용 룸</span></li>
+        <li data-i18n="t020"><b>영업시간</b><span>09:00 – 21:00</span></li>
+        <li data-i18n="t021"><b>라스트오더</b><span>20:30</span></li>
+        <li data-i18n="t022"><b>주차</b><span>매장 앞 무료 20대</span></li>
+        <li data-i18n="t023"><b>반려동물</b><span>1층 애견 전용 룸</span></li>
       </ul>
     </div>
+
+  <nav class="lang-bar" aria-label="Language / 언어 선택">
+      <button type="button" data-lang="ko" aria-pressed="true">한국어</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      <button type="button" data-lang="ja" aria-pressed="false">日本語</button>
+      <button type="button" data-lang="zh-Hans" aria-pressed="false">简体</button>
+      <button type="button" data-lang="zh-Hant" aria-pressed="false">繁體</button>
+      <button type="button" data-lang="vi" aria-pressed="false">Tiếng Việt</button>
+      <button type="button" data-lang="th" aria-pressed="false">ไทย</button>
+      <button type="button" data-lang="id" aria-pressed="false">ID</button>
+      <button type="button" data-lang="ms" aria-pressed="false">MS</button>
+      <button type="button" data-lang="tl" aria-pressed="false">TL</button>
+      <button type="button" data-lang="ru" aria-pressed="false">RU</button>
+  </nav>
   </section>
 
   <section class="block" id="store" aria-labelledby="store-title">
     <div class="wrap">
       <div class="sec-head reveal">
         <span class="sec-tag">Base Camp</span>
-        <h2 id="store-title">코스의 기준점, 이오대게 하저점</h2>
-        <p>강구항 대게거리에서 영덕대게로를 따라 북쪽으로 3.6km. 대게거리 중심을 지나 바다를 정면으로 둔 자리에 있습니다. 매장 앞 전면이 주차장이라 차에서 내려 바로 들어가고, 식사 전후 동선을 짤 때 출발점으로 쓰기 좋은 위치입니다.</p>
+        <h2 id="store-title" data-i18n="t024">코스의 기준점, 이오대게 하저점</h2>
+        <p data-i18n="t025">강구항 대게거리에서 영덕대게로를 따라 북쪽으로 3.6km. 대게거리 중심을 지나 바다를 정면으로 둔 자리에 있습니다. 매장 앞 전면이 주차장이라 차에서 내려 바로 들어가고, 식사 전후 동선을 짤 때 출발점으로 쓰기 좋은 위치입니다.</p>
       </div>
 
       <div class="store-grid">
         <div class="card">
-          <h3>매장 기본 정보</h3>
+          <h3 data-i18n="t026">매장 기본 정보</h3>
           <ul class="facts">
-            <li><span class="k">상호</span><span class="v">이오대게 하저점 <small>영덕강구항대게맛집 이오 · 하저점</small></span></li>
-            <li><span class="k">주소</span><span class="v">경북 영덕군 강구면 영덕대게로 451</span></li>
-            <li><span class="k">전화</span><span class="v"><a href="tel:+8250714658838">0507-1465-8838</a></span></li>
-            <li><span class="k">영업시간</span><span class="v">매일 09:00 – 21:00 <small>라스트오더 20:30</small></span></li>
-            <li><span class="k">주차</span><span class="v">매장 앞 무료 주차 20대</span></li>
-            <li><span class="k">반려동물</span><span class="v">1층 애견 전용 룸 운영</span></li>
-            <li><span class="k">좌석 뷰</span><span class="v">블루 &amp; 화이트 통창 오션뷰</span></li>
+            <li><span class="k" data-i18n="t027">상호</span><span class="v" data-i18n="t028">이오대게 하저점 <small>영덕강구항대게맛집 이오 · 하저점</small></span></li>
+            <li><span class="k" data-i18n="t029">주소</span><span class="v" data-i18n="t030">경북 영덕군 강구면 영덕대게로 451</span></li>
+            <li><span class="k" data-i18n="t031">전화</span><span class="v"><a href="tel:+8250714658838">0507-1465-8838</a></span></li>
+            <li><span class="k" data-i18n="t032">영업시간</span><span class="v" data-i18n="t033">매일 09:00 – 21:00 <small>라스트오더 20:30</small></span></li>
+            <li><span class="k" data-i18n="t034">주차</span><span class="v" data-i18n="t035">매장 앞 무료 주차 20대</span></li>
+            <li><span class="k" data-i18n="t036">반려동물</span><span class="v" data-i18n="t037">1층 애견 전용 룸 운영</span></li>
+            <li><span class="k" data-i18n="t038">좌석 뷰</span><span class="v" data-i18n="t039">블루 &amp; 화이트 통창 오션뷰</span></li>
           </ul>
-          <p class="note">가격·할인·이벤트는 이 사이트에 적지 않습니다. 메뉴 구성과 금액은 매장으로 전화해 확인해 주세요. (기준일 2026-12-07)</p>
+          <p class="note" data-i18n="t040">가격·할인·이벤트는 이 사이트에 적지 않습니다. 메뉴 구성과 금액은 매장으로 전화해 확인해 주세요. (기준일 2026-12-07)</p>
         </div>
 
         <div class="card">
-          <h3>대표 메뉴 구성</h3>
+          <h3 data-i18n="t041">대표 메뉴 구성</h3>
           <ul class="signature">
-            <li>살얼음 베이스의 <strong>빙수 대게회 · 꽃 대게회</strong></li>
-            <li><strong>훈연 대게다리 치즈버터구이</strong> — 훈연 · 치즈버터 · 직화 토치</li>
-            <li><strong>모차렐라 대게다리 튀김</strong></li>
-            <li><strong>대게찜 → 게딱지 내장볶음밥 → 대게탕</strong>(라면사리)으로 이어지는 마무리</li>
-            <li>단품 · 식사: <strong>이오물회</strong>(곽범물회, 고추장 베이스 살얼음 육수), 회덮밥, 홍게게장정식, 홍게탕, <strong>수제 이오돈가스</strong></li>
-            <li>포장: 전 부위 손질 · 컷팅 후 대게 본품 + 대게탕 + 게딱지 볶음밥 + 이오물회 구성</li>
+            <li data-i18n="t042">살얼음 베이스의 <strong>빙수 대게회 · 꽃 대게회</strong></li>
+            <li data-i18n="t043"><strong>훈연 대게다리 치즈버터구이</strong> — 훈연 · 치즈버터 · 직화 토치</li>
+            <li data-i18n="t044"><strong>모차렐라 대게다리 튀김</strong></li>
+            <li data-i18n="t045"><strong>대게찜 → 게딱지 내장볶음밥 → 대게탕</strong>(라면사리)으로 이어지는 마무리</li>
+            <li data-i18n="t046">단품 · 식사: <strong>이오물회</strong>(곽범물회, 고추장 베이스 살얼음 육수), 회덮밥, 홍게게장정식, 홍게탕, <strong>수제 이오돈가스</strong></li>
+            <li data-i18n="t047">포장: 전 부위 손질 · 컷팅 후 대게 본품 + 대게탕 + 게딱지 볶음밥 + 이오물회 구성</li>
           </ul>
-          <p class="note">아이와 함께 왔다면 수제 이오돈가스와 게딱지 볶음밥이, 어른만 왔다면 4종 코스 구성이 무난합니다. 유튜브 <em>ootb STUDIO</em> 《인기 맛집》 ‘곽범 영덕 편’에서 영덕 1등 맛집으로 지목된 곽범물회가 이 집 물회입니다. <a href="#broadcast">방송 장면과 실제 멘트 보기 ↓</a></p>
+          <p class="note" data-i18n="t048">아이와 함께 왔다면 수제 이오돈가스와 게딱지 볶음밥이, 어른만 왔다면 4종 코스 구성이 무난합니다. 유튜브 <em>ootb STUDIO</em> 《인기 맛집》 ‘곽범 영덕 편’에서 영덕 1등 맛집으로 지목된 곽범물회가 이 집 물회입니다. <a href="#broadcast">방송 장면과 실제 멘트 보기 ↓</a></p>
         </div>
       </div>
 
-      <h3 class="reasons-title">그래서 코스마다 하저점에서 시작합니다 — 기준점으로 쓰는 이유</h3>
+      <h3 class="reasons-title" data-i18n="t049">그래서 코스마다 하저점에서 시작합니다 — 기준점으로 쓰는 이유</h3>
       <div class="reasons">
         <div class="reason reveal">
-          <span class="tag">주차</span>
-          <b>매장 앞 전면 무료 주차 20대</b>
-          <p>차에서 내리면 바로 매장입니다. 짐이 많거나 어르신·아이가 함께여도 식사 전후 짐 나르는 동선이 짧습니다.</p>
+          <span class="tag" data-i18n="t050">주차</span>
+          <b data-i18n="t051">매장 앞 전면 무료 주차 20대</b>
+          <p data-i18n="t052">차에서 내리면 바로 매장입니다. 짐이 많거나 어르신·아이가 함께여도 식사 전후 짐 나르는 동선이 짧습니다.</p>
         </div>
         <div class="reason reveal">
-          <span class="tag">산책</span>
-          <b>하저해수욕장까지 도보 약 7분</b>
-          <p>1km 백사장이 매장 뒤편 0.5km. 대게찜 → 게딱지 볶음밥 → 대게탕으로 마무리하고 그대로 걸어 나가 소화 산책을 하기 좋습니다.</p>
+          <span class="tag" data-i18n="t053">산책</span>
+          <b data-i18n="t054">하저해수욕장까지 도보 약 7분</b>
+          <p data-i18n="t055">1km 백사장이 매장 뒤편 0.5km. 대게찜 → 게딱지 볶음밥 → 대게탕으로 마무리하고 그대로 걸어 나가 소화 산책을 하기 좋습니다.</p>
         </div>
         <div class="reason reveal">
-          <span class="tag">반려견</span>
-          <b>1층 애견 전용 룸</b>
-          <p>식사 중 반려견이 머무는 공간이 따로 있습니다. 코스 3의 바다·숲 일정과 붙여 반나절로 묶을 수 있습니다.</p>
+          <span class="tag" data-i18n="t056">반려견</span>
+          <b data-i18n="t057">1층 애견 전용 룸</b>
+          <p data-i18n="t058">식사 중 반려견이 머무는 공간이 따로 있습니다. 코스 3의 바다·숲 일정과 붙여 반나절로 묶을 수 있습니다.</p>
         </div>
         <div class="reason reveal">
-          <span class="tag">메뉴</span>
-          <b>4종 대게 코스 + 수제 이오돈가스</b>
-          <p>어른은 살얼음 대게회부터 이어지는 4종 코스, 아이는 수제 이오돈가스와 게딱지 볶음밥. 한 자리에서 같이 해결됩니다.</p>
+          <span class="tag" data-i18n="t059">메뉴</span>
+          <b data-i18n="t060">4종 대게 코스 + 수제 이오돈가스</b>
+          <p data-i18n="t061">어른은 살얼음 대게회부터 이어지는 4종 코스, 아이는 수제 이오돈가스와 게딱지 볶음밥. 한 자리에서 같이 해결됩니다.</p>
         </div>
       </div>
 
       <div class="book-strip">
         <div>
-          <h3>네이버 예약으로 자리와 시간을 먼저 잡으세요</h3>
-          <p>네이버 플레이스 ‘이오대게 하저점’ 예약 탭에서 날짜·시간을 골라 바로 확정됩니다. 전화 예약도 됩니다.</p>
+          <h3 data-i18n="t062">네이버 예약으로 자리와 시간을 먼저 잡으세요</h3>
+          <p data-i18n="t063">네이버 플레이스 ‘이오대게 하저점’ 예약 탭에서 날짜·시간을 골라 바로 확정됩니다. 전화 예약도 됩니다.</p>
         </div>
         <div class="book-strip-actions">
-          <a class="btn btn-naver" href="https://m.place.naver.com/restaurant/1090286096/booking" target="_blank" rel="noopener noreferrer">네이버 예약</a>
-          <a class="btn btn-outline" href="tel:+8250714658838">0507-1465-8838 전화</a>
+          <a class="btn btn-naver" href="https://m.place.naver.com/restaurant/1090286096/booking" target="_blank" rel="noopener noreferrer" data-i18n="t064">네이버 예약</a>
+          <a class="btn btn-outline" href="tel:+8250714658838" data-i18n="t065">0507-1465-8838 전화</a>
         </div>
       </div>
     </div>
@@ -201,77 +238,77 @@
   <section class="block bcast" id="broadcast" aria-labelledby="bcast-title">
     <div class="wrap">
       <div class="sec-head reveal">
-        <span class="sec-tag"><span class="ico" aria-hidden="true">📺</span> 방송 소개 · ootb STUDIO 《인기 맛집》</span>
-        <h2 id="bcast-title">AI가 “영덕 1등”으로 지목한 집, 곽범이 새벽 첫차 타고 왔습니다</h2>
-        <p>ootb STUDIO 《인기 맛집》 시즌2 1화 영덕 편(2026년 10월 2일 공개)은 AI 추천과 인간 추천, 현지인 추천을 겨루는 회차입니다. 이 방송에서 AI는 “영덕에서 딱 한 곳”으로 이 집을 골랐고, 곽범은 그날 새벽 5시 첫차를 타고 강구까지 내려와 이 자리에서 물회 한 그릇을 비웠습니다.</p>
+        <span class="sec-tag" data-i18n="t066"><span class="ico" aria-hidden="true">📺</span> 방송 소개 · ootb STUDIO 《인기 맛집》</span>
+        <h2 id="bcast-title" data-i18n="t067">AI가 “영덕 1등”으로 지목한 집, 곽범이 새벽 첫차 타고 왔습니다</h2>
+        <p data-i18n="t068">ootb STUDIO 《인기 맛집》 시즌2 1화 영덕 편(2026년 10월 2일 공개)은 AI 추천과 인간 추천, 현지인 추천을 겨루는 회차입니다. 이 방송에서 AI는 “영덕에서 딱 한 곳”으로 이 집을 골랐고, 곽범은 그날 새벽 5시 첫차를 타고 강구까지 내려와 이 자리에서 물회 한 그릇을 비웠습니다.</p>
       </div>
 
       <div class="bcast-grid">
         <figure class="bcast-player reveal">
-          <a class="bcast-screen" href="https://www.youtube.com/watch?v=Ol_fROSTGpo&amp;t=521s" target="_blank" rel="noopener noreferrer" aria-label="ootb STUDIO 《인기 맛집》 시즌2 1화 곽범 영덕 편을 유튜브에서 8분 41초부터 보기">
+          <a class="bcast-screen" href="https://www.youtube.com/watch?v=Ol_fROSTGpo&amp;t=521s" target="_blank" rel="noopener noreferrer" aria-label="ootb STUDIO 《인기 맛집》 시즌2 1화 곽범 영덕 편을 유튜브에서 8분 41초부터 보기" data-i18n-aria-label="a004">
             <span class="bcast-live" aria-hidden="true"><i></i>ON AIR</span>
-            <span class="bcast-stamp"><b>8:41</b> 곽범 등장</span>
+            <span class="bcast-stamp" data-i18n="t069"><b>8:41</b> 곽범 등장</span>
             <span class="bcast-center">
               <span class="bcast-play" aria-hidden="true">
                 <svg viewBox="0 0 24 24" focusable="false"><path d="M8 5.5v13l11-6.5z"/></svg>
               </span>
-              <span class="bcast-copy">
+              <span class="bcast-copy" data-i18n="t070">
                 <span class="ch">ootb STUDIO</span>
                 <span class="ti">《인기 맛집》 시즌2 1화</span>
                 <span class="me">영덕 편 · 2026-10-02 · 34:05</span>
               </span>
             </span>
           </a>
-          <figcaption>카드를 누르면 유튜브에서 이 장면(8분 41초)부터 재생됩니다. 영상 화면과 음성은 ootb STUDIO 채널에서 직접 봅니다.</figcaption>
+          <figcaption data-i18n="t071">카드를 누르면 유튜브에서 이 장면(8분 41초)부터 재생됩니다. 영상 화면과 음성은 ootb STUDIO 채널에서 직접 봅니다.</figcaption>
           <div class="bcast-actions">
-            <a class="btn btn-primary" href="https://www.youtube.com/watch?v=Ol_fROSTGpo&amp;t=521s" target="_blank" rel="noopener noreferrer">8:41부터 보기</a>
-            <a class="btn btn-outline" href="https://www.youtube.com/watch?v=Ol_fROSTGpo" target="_blank" rel="noopener noreferrer">처음부터 보기</a>
+            <a class="btn btn-primary" href="https://www.youtube.com/watch?v=Ol_fROSTGpo&amp;t=521s" target="_blank" rel="noopener noreferrer" data-i18n="t072">8:41부터 보기</a>
+            <a class="btn btn-outline" href="https://www.youtube.com/watch?v=Ol_fROSTGpo" target="_blank" rel="noopener noreferrer" data-i18n="t073">처음부터 보기</a>
           </div>
         </figure>
 
         <div class="card bcast-facts reveal">
-          <h3>방송 정보</h3>
+          <h3 data-i18n="t074">방송 정보</h3>
           <ul class="facts">
-            <li><span class="k">프로그램</span><span class="v">ootb STUDIO 《인기 맛집》 시즌2 1화 <small>영덕 편 · 2026-10-02 공개 · 34:05</small></span></li>
-            <li><span class="k">방식</span><span class="v">AI 추천 vs 인간 추천 vs 현지인 추천 <small>협찬·광고 없이 진행된 회차</small></span></li>
-            <li><span class="k">선정</span><span class="v">AI가 “영덕 1등 맛집”으로 지목 <small>곽범이 새벽 5시 첫차를 타고 직접 방문</small></span></li>
-            <li><span class="k">주문</span><span class="v">스페셜물회 <small>전복 포함 · 생선구이·간장게장·튀김·대게탕 상차림</small></span></li>
+            <li><span class="k" data-i18n="t075">프로그램</span><span class="v" data-i18n="t076">ootb STUDIO 《인기 맛집》 시즌2 1화 <small>영덕 편 · 2026-10-02 공개 · 34:05</small></span></li>
+            <li><span class="k" data-i18n="t077">방식</span><span class="v" data-i18n="t078">AI 추천 vs 인간 추천 vs 현지인 추천 <small>협찬·광고 없이 진행된 회차</small></span></li>
+            <li><span class="k" data-i18n="t079">선정</span><span class="v" data-i18n="t080">AI가 “영덕 1등 맛집”으로 지목 <small>곽범이 새벽 5시 첫차를 타고 직접 방문</small></span></li>
+            <li><span class="k" data-i18n="t081">주문</span><span class="v" data-i18n="t082">스페셜물회 <small>전복 포함 · 생선구이·간장게장·튀김·대게탕 상차림</small></span></li>
           </ul>
         </div>
       </div>
 
       <figure class="bcast-quote reveal">
-        <blockquote>“장난 안 치고 진짜 맛있어. 내 마음속 1등 물회집.”</blockquote>
-        <figcaption>곽범 · 《인기 맛집》 시즌2 1화, 이 집에서</figcaption>
+        <blockquote data-i18n="t083">“장난 안 치고 진짜 맛있어. 내 마음속 1등 물회집.”</blockquote>
+        <figcaption data-i18n="t084">곽범 · 《인기 맛집》 시즌2 1화, 이 집에서</figcaption>
       </figure>
 
       <div class="bcast-quotes">
-        <blockquote class="reveal"><p>“포항에서 해병대 나와서 물회 많이 먹어봤는데, 살면서 먹어본 물회 중에 가장 맛있을 가능성이 크다.”</p></blockquote>
-        <blockquote class="reveal"><p>“텁텁한 고추장 맛이 전혀 없고, 계속 당기는 새콤달콤함.”</p></blockquote>
+        <blockquote class="reveal"><p data-i18n="t085">“포항에서 해병대 나와서 물회 많이 먹어봤는데, 살면서 먹어본 물회 중에 가장 맛있을 가능성이 크다.”</p></blockquote>
+        <blockquote class="reveal"><p data-i18n="t086">“텁텁한 고추장 맛이 전혀 없고, 계속 당기는 새콤달콤함.”</p></blockquote>
       </div>
 
       <div class="bcast-dish reveal">
         <div>
           <p class="eyebrow">Special mulhoe</p>
-          <h3>스페셜물회 — 전복이 들어간 그 물회</h3>
-          <p>방송 화면에 잡힌 구성은 배 · 오이 · 양배추 · 미역 · 광어 · 세꼬시 · 멍게 · 전복입니다. 여기에 생선구이 · 간장게장 · 튀김 · 대게탕이 한 상에 함께 나왔고, 곽범은 물회에 밥을 비벼 마무리했습니다.</p>
-          <p>이 집 메뉴의 <strong>이오물회(곽범물회)</strong>가 방송에 나온 그 물회입니다. 고추장 베이스에 살얼음 육수로 내는 방식이라, 방송에서 말한 “텁텁함 없이 당기는 새콤달콤함”이 이 집 물회의 결입니다.</p>
-          <a class="btn btn-outline btn-sm" href="#store">대표 메뉴 구성 보기</a>
+          <h3 data-i18n="t087">스페셜물회 — 전복이 들어간 그 물회</h3>
+          <p data-i18n="t088">방송 화면에 잡힌 구성은 배 · 오이 · 양배추 · 미역 · 광어 · 세꼬시 · 멍게 · 전복입니다. 여기에 생선구이 · 간장게장 · 튀김 · 대게탕이 한 상에 함께 나왔고, 곽범은 물회에 밥을 비벼 마무리했습니다.</p>
+          <p data-i18n="t089">이 집 메뉴의 <strong>이오물회(곽범물회)</strong>가 방송에 나온 그 물회입니다. 고추장 베이스에 살얼음 육수로 내는 방식이라, 방송에서 말한 “텁텁함 없이 당기는 새콤달콤함”이 이 집 물회의 결입니다.</p>
+          <a class="btn btn-outline btn-sm" href="#store" data-i18n="t090">대표 메뉴 구성 보기</a>
         </div>
         <div class="bcast-mix">
-          <p class="mix-label">스페셜물회 구성</p>
+          <p class="mix-label" data-i18n="t091">스페셜물회 구성</p>
           <ul class="chips">
-            <li>배</li><li>오이</li><li>양배추</li><li>미역</li>
-            <li>광어</li><li>세꼬시</li><li>멍게</li><li>전복</li>
+            <li data-i18n="t092">배</li><li data-i18n="t093">오이</li><li data-i18n="t094">양배추</li><li data-i18n="t095">미역</li>
+            <li data-i18n="t096">광어</li><li data-i18n="t097">세꼬시</li><li data-i18n="t098">멍게</li><li data-i18n="t099">전복</li>
           </ul>
-          <p class="mix-label">함께 나온 상차림</p>
+          <p class="mix-label" data-i18n="t100">함께 나온 상차림</p>
           <ul class="chips">
-            <li>생선구이</li><li>간장게장</li><li>튀김</li><li>대게탕</li>
+            <li data-i18n="t101">생선구이</li><li data-i18n="t102">간장게장</li><li data-i18n="t103">튀김</li><li data-i18n="t104">대게탕</li>
           </ul>
         </div>
       </div>
 
-      <p class="note">방송 소개 문구는 ootb STUDIO 영상에 실제로 나온 멘트를 그대로 옮겼습니다. 《인기 맛집》은 광고·협찬 없이 제작되는 프로그램이며 영상 설명란에도 같은 안내가 있습니다. 이 사이트는 방송에 나온 숫자를 가격으로 옮기지 않습니다.</p>
+      <p class="note" data-i18n="t105">방송 소개 문구는 ootb STUDIO 영상에 실제로 나온 멘트를 그대로 옮겼습니다. 《인기 맛집》은 광고·협찬 없이 제작되는 프로그램이며 영상 설명란에도 같은 안내가 있습니다. 이 사이트는 방송에 나온 숫자를 가격으로 옮기지 않습니다.</p>
     </div>
   </section>
 
@@ -284,54 +321,54 @@
     <div class="wrap">
       <div class="scene-head">
         <p class="sec-tag">Store photos</p>
-        <h2 id="photos-title">김이 피어오르는 대게, 창밖은 하저 바다</h2>
-        <p>매장에서 촬영한 실제 사진 여덟 장입니다. 대게찜에서 게딱지 내장볶음밥으로 넘어가는 동안 통창 너머로는 바다가 계속 보입니다. 카드에 마우스를 올리면 살짝 기울고, 스크롤하면 층마다 다른 속도로 흐릅니다.</p>
+        <h2 id="photos-title" data-i18n="t106">김이 피어오르는 대게, 창밖은 하저 바다</h2>
+        <p data-i18n="t107">매장에서 촬영한 실제 사진 여덟 장입니다. 대게찜에서 게딱지 내장볶음밥으로 넘어가는 동안 통창 너머로는 바다가 계속 보입니다. 카드에 마우스를 올리면 살짝 기울고, 스크롤하면 층마다 다른 속도로 흐릅니다.</p>
       </div>
 
       <div class="tilt-field">
         <figure class="tilt-card">
           <img src="images/store-parking.jpg" width="1200" height="866" loading="lazy" decoding="async"
-               alt="이오대게 하저점 매장 앞 전면 주차장에 차량이 주차된 모습">
-          <figcaption>매장 앞 전면 무료 주차 — 차에서 내려 바로 입구로 들어갑니다.</figcaption>
+               alt="이오대게 하저점 매장 앞 전면 주차장에 차량이 주차된 모습" data-i18n-alt="a005">
+          <figcaption data-i18n="t108">매장 앞 전면 무료 주차 — 차에서 내려 바로 입구로 들어갑니다.</figcaption>
         </figure>
         <figure class="tilt-card">
           <img src="images/hall-oceanview.jpg" width="1200" height="849" loading="lazy" decoding="async"
-               alt="이오대게 하저점 매장 내부 홀, 창 너머로 바다가 보이는 좌석">
-          <figcaption>블루 &amp; 화이트 홀 — 창가 쪽으로 하저 바다가 보입니다.</figcaption>
+               alt="이오대게 하저점 매장 내부 홀, 창 너머로 바다가 보이는 좌석" data-i18n-alt="a006">
+          <figcaption data-i18n="t109">블루 &amp; 화이트 홀 — 창가 쪽으로 하저 바다가 보입니다.</figcaption>
         </figure>
         <figure class="tilt-card">
           <img src="images/scene/exterior-wide.jpg" width="1600" height="963" loading="lazy" decoding="async"
-               alt="영덕대게로 변에서 본 이오대게 하저점 외관과 간판">
-          <figcaption>영덕대게로에서 본 매장 외관</figcaption>
+               alt="영덕대게로 변에서 본 이오대게 하저점 외관과 간판" data-i18n-alt="a007">
+          <figcaption data-i18n="t110">영덕대게로에서 본 매장 외관</figcaption>
         </figure>
         <figure class="tilt-card">
           <img src="images/scene/night-wide.jpg" width="1600" height="1024" loading="lazy" decoding="async"
-               alt="해가 진 뒤 불을 켠 이오대게 하저점 외관">
-          <figcaption>해가 진 뒤의 매장 외관 · 21:00까지 영업</figcaption>
+               alt="해가 진 뒤 불을 켠 이오대게 하저점 외관" data-i18n-alt="a008">
+          <figcaption data-i18n="t111">해가 진 뒤의 매장 외관 · 21:00까지 영업</figcaption>
         </figure>
         <figure class="tilt-card">
           <img src="images/daege-steam.jpg" width="1200" height="1165" loading="lazy" decoding="async"
-               alt="접시에 담아 낸 대게찜, 다리 살과 몸통·게딱지 속 알">
-          <figcaption>대게찜 — 다리 살과 몸통, 게딱지 속 알까지.</figcaption>
+               alt="접시에 담아 낸 대게찜, 다리 살과 몸통·게딱지 속 알" data-i18n-alt="a009">
+          <figcaption data-i18n="t112">대게찜 — 다리 살과 몸통, 게딱지 속 알까지.</figcaption>
         </figure>
         <figure class="tilt-card">
           <img src="images/scene/table-wide.jpg" width="1600" height="1089" loading="lazy" decoding="async"
-               alt="대게 다리와 해산물, 반찬이 한상 차려진 이오대게 하저점 상차림">
-          <figcaption>대게 코스 상차림 한 상</figcaption>
+               alt="대게 다리와 해산물, 반찬이 한상 차려진 이오대게 하저점 상차림" data-i18n-alt="a010">
+          <figcaption data-i18n="t113">대게 코스 상차림 한 상</figcaption>
         </figure>
         <figure class="tilt-card">
           <img src="images/hwe-plate.jpg" width="1003" height="1200" loading="lazy" decoding="async"
-               alt="회와 대게를 담아 낸 회 상차림 접시">
-          <figcaption>회 상차림</figcaption>
+               alt="회와 대게를 담아 낸 회 상차림 접시" data-i18n-alt="a011">
+          <figcaption data-i18n="t114">회 상차림</figcaption>
         </figure>
         <figure class="tilt-card">
           <img src="images/donkatsu-hwe.jpg" width="935" height="1200" loading="lazy" decoding="async"
-               alt="수제 이오돈가스와 이오물회, 창가 자리에서 바다를 보며 놓인 상차림">
-          <figcaption>수제 이오돈가스와 이오물회 — 창가 자리에서</figcaption>
+               alt="수제 이오돈가스와 이오물회, 창가 자리에서 바다를 보며 놓인 상차림" data-i18n-alt="a012">
+          <figcaption data-i18n="t115">수제 이오돈가스와 이오물회 — 창가 자리에서</figcaption>
         </figure>
       </div>
 
-      <p class="scene-foot">사진 설명은 사진에 실제로 보이는 것만 적었습니다.</p>
+      <p class="scene-foot" data-i18n="t116">사진 설명은 사진에 실제로 보이는 것만 적었습니다.</p>
     </div>
   </section>
 
@@ -339,8 +376,8 @@
     <div class="wrap">
       <div class="sec-head reveal">
         <span class="sec-tag">4 Courses</span>
-        <h2 id="courses-title">하저점에서 출발하는 관광 코스 4가지</h2>
-        <p>누구와 오는지에 따라 갈 곳이 다릅니다. 부모님·아이·반려견·산행, 네 가지로 나눴고 각 코스는 하저점 식사와 붙여 반나절에서 하루로 묶었습니다. 표시된 이동 시간은 2026-12-07 오전 실시간 교통 기준입니다.</p>
+        <h2 id="courses-title" data-i18n="t117">하저점에서 출발하는 관광 코스 4가지</h2>
+        <p data-i18n="t118">누구와 오는지에 따라 갈 곳이 다릅니다. 부모님·아이·반려견·산행, 네 가지로 나눴고 각 코스는 하저점 식사와 붙여 반나절에서 하루로 묶었습니다. 표시된 이동 시간은 2026-12-07 오전 실시간 교통 기준입니다.</p>
       </div>
 
       <div class="courses">
@@ -350,39 +387,39 @@
           <div class="course-head">
             <div class="num" aria-hidden="true">01</div>
             <div>
-              <h3>부모님 모시고, 오션뷰 반나절</h3>
-              <p class="who">효도 · 어르신 동반 · 걷는 거리 최소</p>
+              <h3 data-i18n="t119">부모님 모시고, 오션뷰 반나절</h3>
+              <p class="who" data-i18n="t120">효도 · 어르신 동반 · 걷는 거리 최소</p>
             </div>
-            <div class="meta"><span>약 3시간 30분</span><span>차 12km</span><span>평지 위주</span></div>
+            <div class="meta"><span data-i18n="t121">약 3시간 30분</span><span data-i18n="t122">차 12km</span><span data-i18n="t123">평지 위주</span></div>
           </div>
           <div class="course-body">
-            <p class="sum">계단과 오르막을 최대한 뺀 코스입니다. 매장 앞 주차 → 창가 자리 식사 → 백사장 평지 산책 → 해맞이공원 전망까지, 이동은 모두 차로 10분 안쪽입니다.</p>
+            <p class="sum" data-i18n="t124">계단과 오르막을 최대한 뺀 코스입니다. 매장 앞 주차 → 창가 자리 식사 → 백사장 평지 산책 → 해맞이공원 전망까지, 이동은 모두 차로 10분 안쪽입니다.</p>
             <ol class="timeline">
               <li>
                 <span class="t">11:30</span>
-                <div class="d"><b>하저점 도착, 창가 오션뷰 자리에서 점심</b>
+                <div class="d" data-i18n="t125"><b>하저점 도착, 창가 오션뷰 자리에서 점심</b>
                   <span>매장 앞 무료 주차 20대. 통창으로 바다가 바로 보이는 자리를 요청하세요. 대게찜 → 게딱지 내장볶음밥 → 대게탕 순서로 천천히.</span></div>
               </li>
               <li>
                 <span class="t">13:00</span>
-                <div class="d"><b>하저해수욕장 백사장 산책</b>
+                <div class="d" data-i18n="t126"><b>하저해수욕장 백사장 산책</b>
                   <span>1km 백사장, 수심 1.3m 안팎의 완만한 해변. 화장실 1개, 해변 도로변 주차 30대(무료).</span>
                   <span class="drive">도보 약 7분 · 0.5km / 차 1분</span></div>
               </li>
               <li>
                 <span class="t">14:00</span>
-                <div class="d"><b>영덕 해맞이공원 · 창포말등대</b>
+                <div class="d" data-i18n="t127"><b>영덕 해맞이공원 · 창포말등대</b>
                   <span>대게 집게발 모양의 창포말등대와 해안 산책로, 뒤편 풍력발전단지. 경사가 완만해 천천히 걸어도 부담이 적습니다.</span>
                   <span class="drive">차 10분 · 5.6km</span></div>
               </li>
               <li>
                 <span class="t">15:00</span>
-                <div class="d"><b>영덕신재생에너지전시관 또는 해안 드라이브</b>
+                <div class="d" data-i18n="t128"><b>영덕신재생에너지전시관 또는 해안 드라이브</b>
                   <span>전시관은 09:00–18:00, <strong>월요일 휴무</strong>. 월요일이면 해맞이공원에서 대탄·오보 방면 해안도로를 그대로 달리다 돌아오는 편이 낫습니다.</span>
                   <span class="drive">차 11분 · 6.0km</span></div>
               </li>
             </ol>
-            <p class="tip"><b>팁</b> · 어르신 동반이면 15시 이후 일정은 하나만 고르세요. 하저해수욕장과 해맞이공원만으로도 반나절이 충분히 채워집니다.</p>
+            <p class="tip" data-i18n="t129"><b>팁</b> · 어르신 동반이면 15시 이후 일정은 하나만 고르세요. 하저해수욕장과 해맞이공원만으로도 반나절이 충분히 채워집니다.</p>
           </div>
         </article>
 
@@ -391,44 +428,44 @@
           <div class="course-head">
             <div class="num" aria-hidden="true">02</div>
             <div>
-              <h3>아이와 함께, 바다 위 산책로와 전시관</h3>
-              <p class="who">가족 · 초등 자녀 · 체험 위주</p>
+              <h3 data-i18n="t130">아이와 함께, 바다 위 산책로와 전시관</h3>
+              <p class="who" data-i18n="t131">가족 · 초등 자녀 · 체험 위주</p>
             </div>
-            <div class="meta"><span>약 4시간</span><span>차 15km</span><span>월요일 전시관 휴무</span></div>
+            <div class="meta"><span data-i18n="t132">약 4시간</span><span data-i18n="t133">차 15km</span><span data-i18n="t134">월요일 전시관 휴무</span></div>
           </div>
           <div class="course-body">
-            <p class="sum">밥 먹고 바로 바다 위 목재데크를 걷고, 실내 전시관에서 쉬고, 항구 구경으로 마무리하는 구성입니다. 아이가 지루할 틈을 주지 않는 순서로 짰습니다.</p>
+            <p class="sum" data-i18n="t135">밥 먹고 바로 바다 위 목재데크를 걷고, 실내 전시관에서 쉬고, 항구 구경으로 마무리하는 구성입니다. 아이가 지루할 틈을 주지 않는 순서로 짰습니다.</p>
             <ol class="timeline">
               <li>
                 <span class="t">11:00</span>
-                <div class="d"><b>하저점 점심 — 수제 이오돈가스와 게딱지 볶음밥</b>
+                <div class="d" data-i18n="t136"><b>하저점 점심 — 수제 이오돈가스와 게딱지 볶음밥</b>
                   <span>아이 몫은 수제 이오돈가스, 어른은 4종 대게 코스. 대게탕에 라면사리를 넣어 마무리하면 아이도 잘 먹습니다.</span></div>
               </li>
               <li>
                 <span class="t">12:30</span>
-                <div class="d"><b>삼사해상공원 해양산책로</b>
+                <div class="d" data-i18n="t137"><b>삼사해상공원 해양산책로</b>
                   <span>바다 위로 놓인 목재 산책로. 주차장이 공원 안에 있고, 걷다 보면 바다를 정면으로 마주합니다.</span>
                   <span class="drive">차 10분 · 5.2km</span></div>
               </li>
               <li>
                 <span class="t">13:30</span>
-                <div class="d"><b>영덕어촌민속전시관</b>
+                <div class="d" data-i18n="t138"><b>영덕어촌민속전시관</b>
                   <span>삼사해상공원 안에 있습니다. 09:00–18:00, <strong>월요일 휴무</strong>. 비 오는 날·더운 날 실내 대안으로 쓰기 좋습니다.</span></div>
               </li>
               <li>
                 <span class="t">14:30</span>
-                <div class="d"><b>강구항 · 영덕대게거리</b>
+                <div class="d" data-i18n="t139"><b>강구항 · 영덕대게거리</b>
                   <span>백여 곳이 넘는 대게 요리집이 모인 거리와 강구등대, 강구시장. 아이와 사진 찍고 간식 사기 좋은 구간입니다.</span>
                   <span class="drive">차 7분 · 3.5km</span></div>
               </li>
               <li>
                 <span class="t">15:30</span>
-                <div class="d"><b>(선택) 축산항 블루로드다리 · 죽도산 전망대</b>
+                <div class="d" data-i18n="t140"><b>(선택) 축산항 블루로드다리 · 죽도산 전망대</b>
                   <span>길이 139m의 블루로드다리를 건너 전망대 등대에 오르면 바다와 풍력발전기가 한눈에 들어옵니다. 시간이 남을 때만.</span>
                   <span class="drive">차 30분 · 22.5km</span></div>
               </li>
             </ol>
-            <p class="tip"><b>주의</b> · 영덕어촌민속전시관과 신재생에너지전시관은 모두 월요일 휴무입니다. 월요일에 오신다면 12:30 삼사해상공원 → 14:00 강구항 → 15:00 하저해수욕장 모래놀이로 바꾸세요.</p>
+            <p class="tip" data-i18n="t141"><b>주의</b> · 영덕어촌민속전시관과 신재생에너지전시관은 모두 월요일 휴무입니다. 월요일에 오신다면 12:30 삼사해상공원 → 14:00 강구항 → 15:00 하저해수욕장 모래놀이로 바꾸세요.</p>
           </div>
         </article>
 
@@ -437,45 +474,45 @@
           <div class="course-head">
             <div class="num" aria-hidden="true">03</div>
             <div>
-              <h3>반려견과 함께, 바다와 숲</h3>
-              <p class="who">반려동물 동반 · 야외 위주</p>
+              <h3 data-i18n="t142">반려견과 함께, 바다와 숲</h3>
+              <p class="who" data-i18n="t143">반려동물 동반 · 야외 위주</p>
             </div>
-            <div class="meta"><span>약 4시간 30분</span><span>차 28km</span><span>1층 애견룸</span></div>
+            <div class="meta"><span data-i18n="t144">약 4시간 30분</span><span data-i18n="t145">차 28km</span><span data-i18n="t146">1층 애견룸</span></div>
           </div>
           <div class="course-body">
-            <p class="sum">식사는 1층 애견 전용 룸에서, 그다음은 한국관광공사 ‘반려동물 동반여행’ 자료에서 동반 가능으로 안내된 장소만 골랐습니다. 목줄과 배변봉투는 기본으로 챙기세요.</p>
+            <p class="sum" data-i18n="t147">식사는 1층 애견 전용 룸에서, 그다음은 한국관광공사 ‘반려동물 동반여행’ 자료에서 동반 가능으로 안내된 장소만 골랐습니다. 목줄과 배변봉투는 기본으로 챙기세요.</p>
             <ol class="timeline">
               <li>
                 <span class="t">11:00</span>
-                <div class="d"><b>하저점 1층 애견 전용 룸에서 식사</b>
+                <div class="d" data-i18n="t148"><b>하저점 1층 애견 전용 룸에서 식사</b>
                   <span>매장 앞 무료 주차 20대라 차에서 내려 바로 들어갑니다. 식사 중 반려견은 애견 룸에서 대기합니다.</span></div>
               </li>
               <li>
                 <span class="t">12:30</span>
-                <div class="d"><b>하저해수욕장 백사장 산책</b>
+                <div class="d" data-i18n="t149"><b>하저해수욕장 백사장 산책</b>
                   <span>비수기 백사장은 사람이 적어 목줄 산책에 좋습니다. 성수기(7월 중순–8월 말)에는 물놀이 인파가 많으니 시간대를 피하세요. 해변 반려견 동반 규정은 현장 안내를 확인해 주세요.</span>
                   <span class="drive">도보 약 7분 · 0.5km / 차 1분</span></div>
               </li>
               <li>
                 <span class="t">13:30</span>
-                <div class="d"><b>영덕 해맞이공원</b>
+                <div class="d" data-i18n="t150"><b>영덕 해맞이공원</b>
                   <span>한국관광공사 반려동물 동반여행 자료 기준 <strong>야외 동반 가능 · 전 견종</strong>(목줄 · 배변봉투, 맹견은 입마개). 해안 산책로와 창포말등대를 함께 봅니다.</span>
                   <span class="drive">차 10분 · 5.6km</span></div>
               </li>
               <li>
                 <span class="t">15:00</span>
-                <div class="d"><b>벌영리 메타세쿼이아 길</b>
+                <div class="d" data-i18n="t151"><b>벌영리 메타세쿼이아 길</b>
                   <span>영해면 벌영리 산54-1의 가로수 숲길. 여름에도 그늘이 지고, 반려동물 동반 가능 장소로 안내되어 있습니다.</span>
                   <span class="drive">차 25분 · 22.5km</span></div>
               </li>
               <li>
                 <span class="t">16:30</span>
-                <div class="d"><b>(선택) 대진해수욕장 또는 강구항 대게거리</b>
+                <div class="d" data-i18n="t152"><b>(선택) 대진해수욕장 또는 강구항 대게거리</b>
                   <span>대진해수욕장도 반려동물 동반 가능 장소로 안내되어 있습니다. 벌영리에서 북쪽으로 이어 붙이면 동선이 짧습니다.</span>
                   <span class="drive">차 29분 · 24.6km (하저점 기준)</span></div>
               </li>
             </ol>
-            <p class="tip"><b>주의</b> · 반려동물 동반여행 자료는 관광지의 야외 동반 조건만 안내합니다. 매장 내부·전시관·식당은 별도 규정이 있으니 들어가기 전에 확인하세요. 괴시리 전통마을은 주거지가 포함된 마을이라 동반 규정을 확인한 뒤 방문하시길 권합니다.</p>
+            <p class="tip" data-i18n="t153"><b>주의</b> · 반려동물 동반여행 자료는 관광지의 야외 동반 조건만 안내합니다. 매장 내부·전시관·식당은 별도 규정이 있으니 들어가기 전에 확인하세요. 괴시리 전통마을은 주거지가 포함된 마을이라 동반 규정을 확인한 뒤 방문하시길 권합니다.</p>
           </div>
         </article>
 
@@ -484,45 +521,45 @@
           <div class="course-head">
             <div class="num" aria-hidden="true">04</div>
             <div>
-              <h3>명산 트레킹 + 해안 드라이브</h3>
-              <p class="who">산행 · 하루 일정 · 체력 필요</p>
+              <h3 data-i18n="t154">명산 트레킹 + 해안 드라이브</h3>
+              <p class="who" data-i18n="t155">산행 · 하루 일정 · 체력 필요</p>
             </div>
-            <div class="meta"><span>약 5–6시간</span><span>차 55km</span><span>12/15까지 산불조심기간</span></div>
+            <div class="meta"><span data-i18n="t156">약 5–6시간</span><span data-i18n="t157">차 55km</span><span data-i18n="t158">12/15까지 산불조심기간</span></div>
           </div>
           <div class="course-body">
-            <p class="sum">오전에 팔각산 8봉을 돌고, 내려와 하저점에서 늦은 점심을 먹은 뒤 해맞이공원~고래불 해안도로를 달리는 하루 코스입니다. 산행을 빼고 칠보산 자연휴양림으로 바꿔도 됩니다.</p>
+            <p class="sum" data-i18n="t159">오전에 팔각산 8봉을 돌고, 내려와 하저점에서 늦은 점심을 먹은 뒤 해맞이공원~고래불 해안도로를 달리는 하루 코스입니다. 산행을 빼고 칠보산 자연휴양림으로 바꿔도 됩니다.</p>
             <ol class="timeline">
               <li>
                 <span class="t">08:20</span>
-                <div class="d"><b>하저점에서 팔각산장 주차장으로 출발</b>
+                <div class="d" data-i18n="t160"><b>하저점에서 팔각산장 주차장으로 출발</b>
                   <span>경북 영덕군 달산면 옥계리 43-3(팔각산로 737). 넓은 무료 주차장과 화장실, 주차장 바로 옆이 등산로 입구입니다.</span>
                   <span class="drive">차 37분 · 24.8km</span></div>
               </li>
               <li>
                 <span class="t">09:00</span>
-                <div class="d"><b>팔각산 1봉~8봉 원점회귀</b>
+                <div class="d" data-i18n="t161"><b>팔각산 1봉~8봉 원점회귀</b>
                   <span>해발 628m, 약 4.5km, 2시간 30분–3시간. 108계단 철제사다리와 로프·쇠줄 구간이 이어지는 암릉 산행입니다. 장갑과 물은 필수, 비 오는 날은 피하세요.</span></div>
               </li>
               <li>
                 <span class="t">12:30</span>
-                <div class="d"><b>하저점으로 복귀, 늦은 점심</b>
+                <div class="d" data-i18n="t162"><b>하저점으로 복귀, 늦은 점심</b>
                   <span>라스트오더 20:30이라 시간 여유가 있습니다. 산행 뒤에는 대게탕과 게딱지 볶음밥이 잘 맞습니다.</span>
                   <span class="drive">차 37분 · 24.8km</span></div>
               </li>
               <li>
                 <span class="t">14:00</span>
-                <div class="d"><b>해맞이공원 해안 드라이브</b>
+                <div class="d" data-i18n="t163"><b>해맞이공원 해안 드라이브</b>
                   <span>7번 국도에서 빠지는 해안도로 구간. 창포말등대와 풍력발전단지를 차창으로 지나갑니다.</span>
                   <span class="drive">차 10분 · 5.6km</span></div>
               </li>
               <li>
                 <span class="t">15:00</span>
-                <div class="d"><b>고래불해수욕장 또는 국립칠보산자연휴양림</b>
+                <div class="d" data-i18n="t164"><b>고래불해수욕장 또는 국립칠보산자연휴양림</b>
                   <span>고래불은 1.8km 백사장과 송림. 칠보산휴양림은 09:00–18:00 운영에 <strong>화요일 휴무</strong>입니다.</span>
                   <span class="drive">고래불 차 27분 · 27.9km / 칠보산휴양림 차 44분 · 38.4km</span></div>
               </li>
             </ol>
-            <p class="tip"><b>확인</b> · 11월 1일–12월 15일은 산불조심기간으로 일부 탐방로가 통제될 수 있습니다. 출발 전 영덕군 공지와 현장 안내판을 확인하세요.</p>
+            <p class="tip" data-i18n="t165"><b>확인</b> · 11월 1일–12월 15일은 산불조심기간으로 일부 탐방로가 통제될 수 있습니다. 출발 전 영덕군 공지와 현장 안내판을 확인하세요.</p>
           </div>
         </article>
 
@@ -531,13 +568,13 @@
       <div class="basecamp-cta">
         <div>
           <p class="eyebrow" style="margin-bottom:14px">Start &amp; Back</p>
-          <h3>네 코스 모두, 하저점에서 출발하고 하저점으로 돌아옵니다</h3>
-          <p>오션뷰 창가 자리에서 식사하고, 바다와 숲을 돌고, 마지막은 대게탕과 게딱지 볶음밥으로 마무리하는 구성입니다. 단체·주말 방문이라면 출발 전에 네이버 예약이나 전화로 자리와 시간을 잡아 두세요.</p>
+          <h3 data-i18n="t166">네 코스 모두, 하저점에서 출발하고 하저점으로 돌아옵니다</h3>
+          <p data-i18n="t167">오션뷰 창가 자리에서 식사하고, 바다와 숲을 돌고, 마지막은 대게탕과 게딱지 볶음밥으로 마무리하는 구성입니다. 단체·주말 방문이라면 출발 전에 네이버 예약이나 전화로 자리와 시간을 잡아 두세요.</p>
         </div>
         <div class="basecamp-cta-actions">
-          <a class="btn btn-naver" href="https://m.place.naver.com/restaurant/1090286096/booking" target="_blank" rel="noopener noreferrer">네이버 예약</a>
-          <a class="btn btn-primary" href="tel:+8250714658838">0507-1465-8838 전화</a>
-          <a class="btn btn-ghost" href="https://www.google.com/maps/dir/?api=1&amp;destination=36.3859354,129.4061105" target="_blank" rel="noopener noreferrer">하저점까지 길찾기</a>
+          <a class="btn btn-naver" href="https://m.place.naver.com/restaurant/1090286096/booking" target="_blank" rel="noopener noreferrer" data-i18n="t168">네이버 예약</a>
+          <a class="btn btn-primary" href="tel:+8250714658838" data-i18n="t169">0507-1465-8838 전화</a>
+          <a class="btn btn-ghost" href="https://www.google.com/maps/dir/?api=1&amp;destination=36.3859354,129.4061105" target="_blank" rel="noopener noreferrer" data-i18n="t170">하저점까지 길찾기</a>
         </div>
       </div>
     </div>
@@ -547,124 +584,124 @@
     <div class="wrap">
       <div class="sec-head reveal">
         <span class="sec-tag">Distances</span>
-        <h2 id="dist-table-title">하저점에서 각 명소까지, 실제 조회값</h2>
-        <p>차량 시간은 TMAP 실시간 교통 기준(2026-12-07 오전 조회)입니다. 주말·성수기·해안도로 정체 시 더 걸릴 수 있습니다. 거리순으로 정렬했습니다.</p>
+        <h2 id="dist-table-title" data-i18n="t171">하저점에서 각 명소까지, 실제 조회값</h2>
+        <p data-i18n="t172">차량 시간은 TMAP 실시간 교통 기준(2026-12-07 오전 조회)입니다. 주말·성수기·해안도로 정체 시 더 걸릴 수 있습니다. 거리순으로 정렬했습니다.</p>
       </div>
 
       <div class="table-wrap">
         <table>
-          <caption>이오대게 하저점(영덕대게로 451) 기준 · 반려동물 표기는 공개 동반 안내 자료(한국관광공사 반려동물 동반여행 등) 기준</caption>
+          <caption data-i18n="t173">이오대게 하저점(영덕대게로 451) 기준 · 반려동물 표기는 공개 동반 안내 자료(한국관광공사 반려동물 동반여행 등) 기준</caption>
           <thead>
             <tr>
-              <th scope="col">명소</th>
-              <th scope="col">차량</th>
-              <th scope="col">거리</th>
-              <th scope="col">주차</th>
-              <th scope="col">반려동물</th>
-              <th scope="col">한 줄 특징</th>
+              <th scope="col" data-i18n="t174">명소</th>
+              <th scope="col" data-i18n="t175">차량</th>
+              <th scope="col" data-i18n="t176">거리</th>
+              <th scope="col" data-i18n="t177">주차</th>
+              <th scope="col" data-i18n="t178">반려동물</th>
+              <th scope="col" data-i18n="t179">한 줄 특징</th>
             </tr>
           </thead>
           <tbody>
             <tr>
-              <td class="place" data-label="명소">하저해수욕장</td>
-              <td class="num" data-label="차량">1분 (도보 약 7분)</td>
+              <td class="place" data-label="명소" data-i18n="t180">하저해수욕장</td>
+              <td class="num" data-label="차량" data-i18n="t181">1분 (도보 약 7분)</td>
               <td class="num" data-label="거리">0.5km</td>
-              <td data-label="주차">무료 30대(해변 도로변)</td>
-              <td data-label="반려동물"><span class="badge badge-check">현장 확인</span></td>
-              <td data-label="특징">1km 백사장, 수심 1.3m, 화장실 1개</td>
+              <td data-label="주차" data-i18n="t182">무료 30대(해변 도로변)</td>
+              <td data-label="반려동물" data-i18n="t183"><span class="badge badge-check">현장 확인</span></td>
+              <td data-label="특징" data-i18n="t184">1km 백사장, 수심 1.3m, 화장실 1개</td>
             </tr>
             <tr>
-              <td class="place" data-label="명소">강구항 · 영덕대게거리</td>
-              <td class="num" data-label="차량">7–8분</td>
+              <td class="place" data-label="명소" data-i18n="t185">강구항 · 영덕대게거리</td>
+              <td class="num" data-label="차량" data-i18n="t186">7–8분</td>
               <td class="num" data-label="거리">3.5–3.6km</td>
-              <td data-label="주차">공영주차장(강구항영덕대게거리)</td>
-              <td data-label="반려동물"><span class="badge badge-yes">야외 가능</span></td>
-              <td data-label="특징">대게 요리집 밀집, 강구등대, 강구시장</td>
+              <td data-label="주차" data-i18n="t187">공영주차장(강구항영덕대게거리)</td>
+              <td data-label="반려동물" data-i18n="t188"><span class="badge badge-yes">야외 가능</span></td>
+              <td data-label="특징" data-i18n="t189">대게 요리집 밀집, 강구등대, 강구시장</td>
             </tr>
             <tr>
-              <td class="place" data-label="명소">삼사해상공원 · 어촌민속전시관</td>
-              <td class="num" data-label="차량">10–11분</td>
+              <td class="place" data-label="명소" data-i18n="t190">삼사해상공원 · 어촌민속전시관</td>
+              <td class="num" data-label="차량" data-i18n="t191">10–11분</td>
               <td class="num" data-label="거리">5.2km</td>
-              <td data-label="주차">공원 내 주차장</td>
-              <td data-label="반려동물"><span class="badge badge-yes">야외 가능</span></td>
-              <td data-label="특징">바다 위 해양산책로, 전시관 09:00–18:00 월 휴무</td>
+              <td data-label="주차" data-i18n="t192">공원 내 주차장</td>
+              <td data-label="반려동물" data-i18n="t193"><span class="badge badge-yes">야외 가능</span></td>
+              <td data-label="특징" data-i18n="t194">바다 위 해양산책로, 전시관 09:00–18:00 월 휴무</td>
             </tr>
             <tr>
-              <td class="place" data-label="명소">영덕 해맞이공원 · 창포말등대</td>
-              <td class="num" data-label="차량">10분</td>
+              <td class="place" data-label="명소" data-i18n="t195">영덕 해맞이공원 · 창포말등대</td>
+              <td class="num" data-label="차량" data-i18n="t196">10분</td>
               <td class="num" data-label="거리">5.6km</td>
-              <td data-label="주차">공원 주차장</td>
-              <td data-label="반려동물"><span class="badge badge-yes">야외 가능</span></td>
-              <td data-label="특징">대게 집게발 모양 등대, 해안산책로, 풍력발전단지</td>
+              <td data-label="주차" data-i18n="t197">공원 주차장</td>
+              <td data-label="반려동물" data-i18n="t198"><span class="badge badge-yes">야외 가능</span></td>
+              <td data-label="특징" data-i18n="t199">대게 집게발 모양 등대, 해안산책로, 풍력발전단지</td>
             </tr>
             <tr>
-              <td class="place" data-label="명소">영덕신재생에너지전시관</td>
-              <td class="num" data-label="차량">11분</td>
+              <td class="place" data-label="명소" data-i18n="t200">영덕신재생에너지전시관</td>
+              <td class="num" data-label="차량" data-i18n="t201">11분</td>
               <td class="num" data-label="거리">6.0km</td>
-              <td data-label="주차">전시관 주차장</td>
-              <td data-label="반려동물"><span class="badge badge-check">실내 확인</span></td>
-              <td data-label="특징">09:00–18:00, 월요일 휴무</td>
+              <td data-label="주차" data-i18n="t202">전시관 주차장</td>
+              <td data-label="반려동물" data-i18n="t203"><span class="badge badge-check">실내 확인</span></td>
+              <td data-label="특징" data-i18n="t204">09:00–18:00, 월요일 휴무</td>
             </tr>
             <tr>
-              <td class="place" data-label="명소">괴시리 전통마을</td>
-              <td class="num" data-label="차량">24분</td>
+              <td class="place" data-label="명소" data-i18n="t205">괴시리 전통마을</td>
+              <td class="num" data-label="차량" data-i18n="t206">24분</td>
               <td class="num" data-label="거리">21.9km</td>
-              <td data-label="주차">마을 주차장</td>
-              <td data-label="반려동물"><span class="badge badge-check">마을 확인</span></td>
-              <td data-label="특징">조선 후기 전통가옥, 블루로드 C코스 경유지</td>
+              <td data-label="주차" data-i18n="t207">마을 주차장</td>
+              <td data-label="반려동물" data-i18n="t208"><span class="badge badge-check">마을 확인</span></td>
+              <td data-label="특징" data-i18n="t209">조선 후기 전통가옥, 블루로드 C코스 경유지</td>
             </tr>
             <tr>
-              <td class="place" data-label="명소">벌영리 메타세쿼이아 길</td>
-              <td class="num" data-label="차량">25분</td>
+              <td class="place" data-label="명소" data-i18n="t210">벌영리 메타세쿼이아 길</td>
+              <td class="num" data-label="차량" data-i18n="t211">25분</td>
               <td class="num" data-label="거리">22.5km</td>
-              <td data-label="주차">갓길·입구 주차</td>
-              <td data-label="반려동물"><span class="badge badge-yes">야외 가능</span></td>
-              <td data-label="특징">영해면 벌영리 산54-1, 가로수 숲길</td>
+              <td data-label="주차" data-i18n="t212">갓길·입구 주차</td>
+              <td data-label="반려동물" data-i18n="t213"><span class="badge badge-yes">야외 가능</span></td>
+              <td data-label="특징" data-i18n="t214">영해면 벌영리 산54-1, 가로수 숲길</td>
             </tr>
             <tr>
-              <td class="place" data-label="명소">축산항 · 죽도산전망대</td>
-              <td class="num" data-label="차량">30분</td>
+              <td class="place" data-label="명소" data-i18n="t215">축산항 · 죽도산전망대</td>
+              <td class="num" data-label="차량" data-i18n="t216">30분</td>
               <td class="num" data-label="거리">22.5km</td>
-              <td data-label="주차">항구 주차장</td>
-              <td data-label="반려동물"><span class="badge badge-check">현장 확인</span></td>
-              <td data-label="특징">139m 블루로드다리, 전망대 등대</td>
+              <td data-label="주차" data-i18n="t217">항구 주차장</td>
+              <td data-label="반려동물" data-i18n="t218"><span class="badge badge-check">현장 확인</span></td>
+              <td data-label="특징" data-i18n="t219">139m 블루로드다리, 전망대 등대</td>
             </tr>
             <tr>
-              <td class="place" data-label="명소">대진해수욕장</td>
-              <td class="num" data-label="차량">29분</td>
+              <td class="place" data-label="명소" data-i18n="t220">대진해수욕장</td>
+              <td class="num" data-label="차량" data-i18n="t221">29분</td>
               <td class="num" data-label="거리">24.6km</td>
-              <td data-label="주차">해변 주차장</td>
-              <td data-label="반려동물"><span class="badge badge-yes">야외 가능</span></td>
-              <td data-label="특징">영해면 영덕대게로 2840, 블루로드 C코스</td>
+              <td data-label="주차" data-i18n="t222">해변 주차장</td>
+              <td data-label="반려동물" data-i18n="t223"><span class="badge badge-yes">야외 가능</span></td>
+              <td data-label="특징" data-i18n="t224">영해면 영덕대게로 2840, 블루로드 C코스</td>
             </tr>
             <tr>
-              <td class="place" data-label="명소">팔각산 (팔각산장 주차장)</td>
-              <td class="num" data-label="차량">37분</td>
+              <td class="place" data-label="명소" data-i18n="t225">팔각산 (팔각산장 주차장)</td>
+              <td class="num" data-label="차량" data-i18n="t226">37분</td>
               <td class="num" data-label="거리">24.8km</td>
-              <td data-label="주차">무료, 넓음</td>
-              <td data-label="반려동물"><span class="badge badge-check">산행 확인</span></td>
-              <td data-label="특징">628m, 8봉 원점회귀 4.5km · 2시간 30분–3시간</td>
+              <td data-label="주차" data-i18n="t227">무료, 넓음</td>
+              <td data-label="반려동물" data-i18n="t228"><span class="badge badge-check">산행 확인</span></td>
+              <td data-label="특징" data-i18n="t229">628m, 8봉 원점회귀 4.5km · 2시간 30분–3시간</td>
             </tr>
             <tr>
-              <td class="place" data-label="명소">고래불해수욕장</td>
-              <td class="num" data-label="차량">27분</td>
+              <td class="place" data-label="명소" data-i18n="t230">고래불해수욕장</td>
+              <td class="num" data-label="차량" data-i18n="t231">27분</td>
               <td class="num" data-label="거리">27.9km</td>
-              <td data-label="주차">유료 주차장</td>
-              <td data-label="반려동물"><span class="badge badge-yes">동반 가능</span></td>
-              <td data-label="특징">1.8km 백사장, 송림, 블루로드 C코스 종점</td>
+              <td data-label="주차" data-i18n="t232">유료 주차장</td>
+              <td data-label="반려동물" data-i18n="t233"><span class="badge badge-yes">동반 가능</span></td>
+              <td data-label="특징" data-i18n="t234">1.8km 백사장, 송림, 블루로드 C코스 종점</td>
             </tr>
             <tr>
-              <td class="place" data-label="명소">국립칠보산자연휴양림</td>
-              <td class="num" data-label="차량">44분</td>
+              <td class="place" data-label="명소" data-i18n="t235">국립칠보산자연휴양림</td>
+              <td class="num" data-label="차량" data-i18n="t236">44분</td>
               <td class="num" data-label="거리">38.4km</td>
-              <td data-label="주차">휴양림 주차장</td>
-              <td data-label="반려동물"><span class="badge badge-check">시설 확인</span></td>
-              <td data-label="특징">병곡면 칠보산길 587, 09:00–18:00 화요일 휴무</td>
+              <td data-label="주차" data-i18n="t237">휴양림 주차장</td>
+              <td data-label="반려동물" data-i18n="t238"><span class="badge badge-check">시설 확인</span></td>
+              <td data-label="특징" data-i18n="t239">병곡면 칠보산길 587, 09:00–18:00 화요일 휴무</td>
             </tr>
           </tbody>
         </table>
       </div>
-      <p class="note">표의 ‘현장 확인’은 공개 자료에서 반려동물 동반 조건을 확인하지 못한 곳입니다. 가능하다고 단정하지 않았습니다. 방문 전 해당 시설에 전화해 확인해 주세요.</p>
+      <p class="note" data-i18n="t240">표의 ‘현장 확인’은 공개 자료에서 반려동물 동반 조건을 확인하지 못한 곳입니다. 가능하다고 단정하지 않았습니다. 방문 전 해당 시설에 전화해 확인해 주세요.</p>
     </div>
   </section>
 
@@ -672,80 +709,80 @@
     <div class="wrap">
       <div class="sec-head reveal">
         <span class="sec-tag">Spots</span>
-        <h2 id="spots-title">코스에 넣은 명소, 이 정도는 알고 가세요</h2>
-        <p>영업·운영 시간은 2026-12-07 조회값입니다. 공휴일·임시휴무는 별도로 공지되니 당일 전화 확인이 가장 정확합니다.</p>
+        <h2 id="spots-title" data-i18n="t241">코스에 넣은 명소, 이 정도는 알고 가세요</h2>
+        <p data-i18n="t242">영업·운영 시간은 2026-12-07 조회값입니다. 공휴일·임시휴무는 별도로 공지되니 당일 전화 확인이 가장 정확합니다.</p>
       </div>
       <div class="spots">
         <div class="spot reveal">
-          <h3>하저해수욕장</h3>
-          <p>1989년 간이해수욕장으로 문을 연 1km 백사장. 수심이 1.3m 안팎으로 완만하고, 가자미·보리멸·우럭이 잘 잡혀 바다낚시터로도 인기입니다.</p>
+          <h3 data-i18n="t243">하저해수욕장</h3>
+          <p data-i18n="t244">1989년 간이해수욕장으로 문을 연 1km 백사장. 수심이 1.3m 안팎으로 완만하고, 가자미·보리멸·우럭이 잘 잡혀 바다낚시터로도 인기입니다.</p>
           <dl>
-            <dt>개장</dt><dd>7월 중순 – 8월 말</dd>
-            <dt>시설</dt><dd>화장실 1개, 성수기 샤워실</dd>
-            <dt>주차</dt><dd>해변 도로변 30대, 무료</dd>
+            <dt data-i18n="t245">개장</dt><dd data-i18n="t246">7월 중순 – 8월 말</dd>
+            <dt data-i18n="t247">시설</dt><dd data-i18n="t248">화장실 1개, 성수기 샤워실</dd>
+            <dt data-i18n="t249">주차</dt><dd data-i18n="t250">해변 도로변 30대, 무료</dd>
           </dl>
         </div>
         <div class="spot reveal">
-          <h3>영덕 해맞이공원 · 창포말등대</h3>
-          <p>1997년 산불로 황폐해진 자리에 해안산책로와 침목계단, 대게 집게발을 닮은 창포말등대, 수선화 단지를 조성한 공원. 뒤편 언덕의 풍력발전기가 함께 보입니다.</p>
+          <h3 data-i18n="t251">영덕 해맞이공원 · 창포말등대</h3>
+          <p data-i18n="t252">1997년 산불로 황폐해진 자리에 해안산책로와 침목계단, 대게 집게발을 닮은 창포말등대, 수선화 단지를 조성한 공원. 뒤편 언덕의 풍력발전기가 함께 보입니다.</p>
           <dl>
-            <dt>위치</dt><dd>영덕읍 창포리 (차 10분)</dd>
-            <dt>반려동물</dt><dd>야외 동반 가능(전 견종)</dd>
-            <dt>연계</dt><dd>블루로드 A·B코스 분기점</dd>
+            <dt data-i18n="t253">위치</dt><dd data-i18n="t254">영덕읍 창포리 (차 10분)</dd>
+            <dt data-i18n="t255">반려동물</dt><dd data-i18n="t256">야외 동반 가능(전 견종)</dd>
+            <dt data-i18n="t257">연계</dt><dd data-i18n="t258">블루로드 A·B코스 분기점</dd>
           </dl>
         </div>
         <div class="spot reveal">
-          <h3>삼사해상공원 · 어촌민속전시관</h3>
-          <p>바다 위로 이어진 해양산책로가 대표 장면. 공원 안 전시관에서 영덕 어촌의 생활사를 볼 수 있어 아이 동반 코스에 넣었습니다.</p>
+          <h3 data-i18n="t259">삼사해상공원 · 어촌민속전시관</h3>
+          <p data-i18n="t260">바다 위로 이어진 해양산책로가 대표 장면. 공원 안 전시관에서 영덕 어촌의 생활사를 볼 수 있어 아이 동반 코스에 넣었습니다.</p>
           <dl>
-            <dt>전시관</dt><dd>09:00–18:00, 월요일 휴무</dd>
-            <dt>문의</dt><dd>054-730-6790</dd>
-            <dt>반려동물</dt><dd>야외 동반 가능</dd>
+            <dt data-i18n="t261">전시관</dt><dd data-i18n="t262">09:00–18:00, 월요일 휴무</dd>
+            <dt data-i18n="t263">문의</dt><dd>054-730-6790</dd>
+            <dt data-i18n="t264">반려동물</dt><dd data-i18n="t265">야외 동반 가능</dd>
           </dl>
         </div>
         <div class="spot reveal">
-          <h3>강구항 · 영덕대게거리</h3>
-          <p>영덕대게의 집산지. 드라마 촬영지로도 알려진 항구로, 백여 곳이 넘는 대게 요리집과 강구시장이 이어집니다. 저녁에는 불빛이 켜져 분위기가 달라집니다.</p>
+          <h3 data-i18n="t266">강구항 · 영덕대게거리</h3>
+          <p data-i18n="t267">영덕대게의 집산지. 드라마 촬영지로도 알려진 항구로, 백여 곳이 넘는 대게 요리집과 강구시장이 이어집니다. 저녁에는 불빛이 켜져 분위기가 달라집니다.</p>
           <dl>
-            <dt>위치</dt><dd>강구면 강구리 (차 7–8분)</dd>
-            <dt>반려동물</dt><dd>야외 동반 가능</dd>
-            <dt>주차</dt><dd>공영주차장 이용</dd>
+            <dt data-i18n="t268">위치</dt><dd data-i18n="t269">강구면 강구리 (차 7–8분)</dd>
+            <dt data-i18n="t270">반려동물</dt><dd data-i18n="t271">야외 동반 가능</dd>
+            <dt data-i18n="t272">주차</dt><dd data-i18n="t273">공영주차장 이용</dd>
           </dl>
         </div>
         <div class="spot reveal">
-          <h3>벌영리 메타세쿼이아 길</h3>
-          <p>영해면 벌영리의 가로수 숲길. 하늘을 덮는 키 큰 나무 사이로 길이 이어져 여름에도 시원하고, 사진 찍기 좋은 구간이 반복됩니다.</p>
+          <h3 data-i18n="t274">벌영리 메타세쿼이아 길</h3>
+          <p data-i18n="t275">영해면 벌영리의 가로수 숲길. 하늘을 덮는 키 큰 나무 사이로 길이 이어져 여름에도 시원하고, 사진 찍기 좋은 구간이 반복됩니다.</p>
           <dl>
-            <dt>주소</dt><dd>영해면 벌영리 산54-1</dd>
-            <dt>이동</dt><dd>차 25분 · 22.5km</dd>
-            <dt>반려동물</dt><dd>야외 동반 가능</dd>
+            <dt data-i18n="t276">주소</dt><dd data-i18n="t277">영해면 벌영리 산54-1</dd>
+            <dt data-i18n="t278">이동</dt><dd data-i18n="t279">차 25분 · 22.5km</dd>
+            <dt data-i18n="t280">반려동물</dt><dd data-i18n="t281">야외 동반 가능</dd>
           </dl>
         </div>
         <div class="spot reveal">
-          <h3>괴시리 전통마을</h3>
-          <p>조선 후기 전통가옥이 남은 마을. 블루로드 C코스가 이곳을 지나고, 목은 이색 기념관과 함께 묶어 보기 좋습니다.</p>
+          <h3 data-i18n="t282">괴시리 전통마을</h3>
+          <p data-i18n="t283">조선 후기 전통가옥이 남은 마을. 블루로드 C코스가 이곳을 지나고, 목은 이색 기념관과 함께 묶어 보기 좋습니다.</p>
           <dl>
-            <dt>주소</dt><dd>영해면 호지마을1길 26</dd>
-            <dt>이동</dt><dd>차 24분 · 21.9km</dd>
-            <dt>문의</dt><dd>054-730-6533</dd>
+            <dt data-i18n="t284">주소</dt><dd data-i18n="t285">영해면 호지마을1길 26</dd>
+            <dt data-i18n="t286">이동</dt><dd data-i18n="t287">차 24분 · 21.9km</dd>
+            <dt data-i18n="t288">문의</dt><dd>054-730-6533</dd>
           </dl>
         </div>
         <div class="spot reveal">
-          <h3>팔각산</h3>
-          <p>해발 628m. 108계단 철제사다리로 시작해 1봉부터 8봉까지 암봉을 잇는 산행으로, 거리보다 시간이 더 걸리는 산입니다. 정상에서 옥계계곡과 영덕 바다가 보입니다.</p>
+          <h3 data-i18n="t289">팔각산</h3>
+          <p data-i18n="t290">해발 628m. 108계단 철제사다리로 시작해 1봉부터 8봉까지 암봉을 잇는 산행으로, 거리보다 시간이 더 걸리는 산입니다. 정상에서 옥계계곡과 영덕 바다가 보입니다.</p>
           <dl>
-            <dt>주차</dt><dd>팔각산장 주차장(무료·넓음)</dd>
-            <dt>코스</dt><dd>8봉 원점회귀 4.5km, 2시간 30분–3시간</dd>
-            <dt>주의</dt><dd>12/15까지 산불조심기간 통제 가능</dd>
+            <dt data-i18n="t291">주차</dt><dd data-i18n="t292">팔각산장 주차장(무료·넓음)</dd>
+            <dt data-i18n="t293">코스</dt><dd data-i18n="t294">8봉 원점회귀 4.5km, 2시간 30분–3시간</dd>
+            <dt data-i18n="t295">주의</dt><dd data-i18n="t296">12/15까지 산불조심기간 통제 가능</dd>
           </dl>
         </div>
         <div class="spot reveal">
-          <h3>국립칠보산자연휴양림</h3>
-          <p>병곡면 칠보산 자락의 국립 휴양림. 산행 대신 숲길 산책과 휴식으로 하루를 마무리하려는 일정에 맞습니다.</p>
+          <h3 data-i18n="t297">국립칠보산자연휴양림</h3>
+          <p data-i18n="t298">병곡면 칠보산 자락의 국립 휴양림. 산행 대신 숲길 산책과 휴식으로 하루를 마무리하려는 일정에 맞습니다.</p>
           <dl>
-            <dt>주소</dt><dd>병곡면 칠보산길 587</dd>
-            <dt>운영</dt><dd>09:00–18:00, 화요일 휴무</dd>
-            <dt>문의</dt><dd>054-732-1607</dd>
+            <dt data-i18n="t299">주소</dt><dd data-i18n="t300">병곡면 칠보산길 587</dd>
+            <dt data-i18n="t301">운영</dt><dd data-i18n="t302">09:00–18:00, 화요일 휴무</dd>
+            <dt data-i18n="t303">문의</dt><dd>054-732-1607</dd>
           </dl>
         </div>
       </div>
@@ -769,19 +806,19 @@
     <div class="wrap">
       <div class="night-card">
         <p class="sec-tag">Reservation</p>
-        <h2 id="book-title">밤 아홉 시까지, 바다가 보이는 자리</h2>
-        <p class="night-hours"><strong>09:00 – 21:00</strong><span>라스트오더 20:30 · 연중 같은 시간에 엽니다</span></p>
-        <p>단체나 주말 방문이라면 날짜와 시간을 먼저 잡아 두세요. 네이버 예약에서 바로 확정되거나, 전화로 자리와 시간을 확인할 수 있습니다.</p>
+        <h2 id="book-title" data-i18n="t304">밤 아홉 시까지, 바다가 보이는 자리</h2>
+        <p class="night-hours" data-i18n="t305"><strong>09:00 – 21:00</strong><span>라스트오더 20:30 · 연중 같은 시간에 엽니다</span></p>
+        <p data-i18n="t306">단체나 주말 방문이라면 날짜와 시간을 먼저 잡아 두세요. 네이버 예약에서 바로 확정되거나, 전화로 자리와 시간을 확인할 수 있습니다.</p>
         <div class="night-actions">
-          <a class="btn btn-naver" href="https://m.place.naver.com/restaurant/1090286096/booking" target="_blank" rel="noopener noreferrer">네이버 예약</a>
-          <a class="btn btn-primary" href="tel:+8250714658838">0507-1465-8838 전화</a>
-          <a class="btn btn-ghost" href="https://www.google.com/maps/dir/?api=1&amp;destination=36.3859354,129.4061105" target="_blank" rel="noopener noreferrer">하저점까지 길찾기</a>
+          <a class="btn btn-naver" href="https://m.place.naver.com/restaurant/1090286096/booking" target="_blank" rel="noopener noreferrer" data-i18n="t307">네이버 예약</a>
+          <a class="btn btn-primary" href="tel:+8250714658838" data-i18n="t308">0507-1465-8838 전화</a>
+          <a class="btn btn-ghost" href="https://www.google.com/maps/dir/?api=1&amp;destination=36.3859354,129.4061105" target="_blank" rel="noopener noreferrer" data-i18n="t309">하저점까지 길찾기</a>
         </div>
         <ul class="chips">
-          <li>매장 앞 무료 주차 20대</li>
-          <li>1층 애견 전용 룸</li>
-          <li>블루 &amp; 화이트 통창 오션뷰</li>
-          <li>영덕대게로 451</li>
+          <li data-i18n="t310">매장 앞 무료 주차 20대</li>
+          <li data-i18n="t311">1층 애견 전용 룸</li>
+          <li data-i18n="t312">블루 &amp; 화이트 통창 오션뷰</li>
+          <li data-i18n="t313">영덕대게로 451</li>
         </ul>
       </div>
     </div>
@@ -791,30 +828,30 @@
     <div class="wrap">
       <div class="sec-head reveal">
         <span class="sec-tag">Directions</span>
-        <h2 id="dir-title">오시는 길</h2>
-        <p>7번 국도에서 강구면 영덕대게로로 들어와 바다 쪽으로 3.6km. 강구항 중심가를 지나 하저리로 올라오면 왼쪽 바다 앞입니다.</p>
+        <h2 id="dir-title" data-i18n="t314">오시는 길</h2>
+        <p data-i18n="t315">7번 국도에서 강구면 영덕대게로로 들어와 바다 쪽으로 3.6km. 강구항 중심가를 지나 하저리로 올라오면 왼쪽 바다 앞입니다.</p>
       </div>
       <div class="dir-grid">
         <div class="map-card">
-          <h3>이오대게 하저점</h3>
-          <address>경북 영덕군 강구면 영덕대게로 451</address>
-          <p style="margin:0 0 18px;color:#bcd7e0;font-size:15px">매일 09:00–21:00 · 라스트오더 20:30 · 매장 앞 무료 주차 20대</p>
+          <h3 data-i18n="t316">이오대게 하저점</h3>
+          <address data-i18n="t317">경북 영덕군 강구면 영덕대게로 451</address>
+          <p style="margin:0 0 18px;color:#bcd7e0;font-size:15px" data-i18n="t318">매일 09:00–21:00 · 라스트오더 20:30 · 매장 앞 무료 주차 20대</p>
           <div class="row">
-            <a class="btn btn-naver" href="https://m.place.naver.com/restaurant/1090286096/booking" target="_blank" rel="noopener noreferrer">네이버 예약</a>
-            <a class="btn btn-primary" href="tel:+8250714658838">전화 걸기</a>
-            <a class="btn btn-ghost" href="https://map.kakao.com/link/search/%EA%B2%BD%EB%B6%81%20%EC%98%81%EB%8D%95%EA%B5%B0%20%EA%B0%95%EA%B5%AC%EB%A9%B4%20%EC%98%81%EB%8D%95%EB%8C%80%EA%B2%8C%EB%A1%9C%20451" target="_blank" rel="noopener noreferrer">카카오맵 길찾기</a>
-            <a class="btn btn-ghost" href="https://www.google.com/maps/dir/?api=1&amp;destination=36.3859354,129.4061105" target="_blank" rel="noopener noreferrer">구글 길찾기</a>
+            <a class="btn btn-naver" href="https://m.place.naver.com/restaurant/1090286096/booking" target="_blank" rel="noopener noreferrer" data-i18n="t319">네이버 예약</a>
+            <a class="btn btn-primary" href="tel:+8250714658838" data-i18n="t320">전화 걸기</a>
+            <a class="btn btn-ghost" href="https://map.kakao.com/link/search/%EA%B2%BD%EB%B6%81%20%EC%98%81%EB%8D%95%EA%B5%B0%20%EA%B0%95%EA%B5%AC%EB%A9%B4%20%EC%98%81%EB%8D%95%EB%8C%80%EA%B2%8C%EB%A1%9C%20451" target="_blank" rel="noopener noreferrer" data-i18n="t321">카카오맵 길찾기</a>
+            <a class="btn btn-ghost" href="https://www.google.com/maps/dir/?api=1&amp;destination=36.3859354,129.4061105" target="_blank" rel="noopener noreferrer" data-i18n="t322">구글 길찾기</a>
           </div>
         </div>
         <div class="card">
-          <h3>주차와 반려동물</h3>
+          <h3 data-i18n="t323">주차와 반려동물</h3>
           <ul class="facts">
-            <li><span class="k">주차</span><span class="v">매장 앞 전면 무료 주차 20대 <small>차에서 내려 바로 매장으로 들어갑니다.</small></span></li>
-            <li><span class="k">반려견</span><span class="v">1층 애견 전용 룸 <small>식사 중 반려견이 머무는 공간입니다.</small></span></li>
-            <li><span class="k">뷰</span><span class="v">블루 &amp; 화이트 통창 오션뷰</span></li>
-            <li><span class="k">포장</span><span class="v">전 부위 손질·컷팅 후 포장 가능</span></li>
+            <li><span class="k" data-i18n="t324">주차</span><span class="v" data-i18n="t325">매장 앞 전면 무료 주차 20대 <small>차에서 내려 바로 매장으로 들어갑니다.</small></span></li>
+            <li><span class="k" data-i18n="t326">반려견</span><span class="v" data-i18n="t327">1층 애견 전용 룸 <small>식사 중 반려견이 머무는 공간입니다.</small></span></li>
+            <li><span class="k" data-i18n="t328">뷰</span><span class="v" data-i18n="t329">블루 &amp; 화이트 통창 오션뷰</span></li>
+            <li><span class="k" data-i18n="t330">포장</span><span class="v" data-i18n="t331">전 부위 손질·컷팅 후 포장 가능</span></li>
           </ul>
-          <p class="note">숙소·관광지의 반려동물 동반 규정은 시설마다 다릅니다. 매장 1층 애견 룸 외 장소는 방문 전에 각 시설로 확인해 주세요.</p>
+          <p class="note" data-i18n="t332">숙소·관광지의 반려동물 동반 규정은 시설마다 다릅니다. 매장 1층 애견 룸 외 장소는 방문 전에 각 시설로 확인해 주세요.</p>
         </div>
       </div>
 
@@ -822,8 +859,8 @@
         <iframe
           title="이오대게 하저점 위치 지도 (경북 영덕군 강구면 영덕대게로 451)"
           src="https://maps.google.com/maps?q=36.3859354,129.4061105&amp;hl=ko&amp;z=16&amp;output=embed"
-          width="100%" height="360" style="border:0" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
-        <p class="map-note">지도에 표시된 위치는 좌표(36.3859354, 129.4061105) 기준입니다. 지도 앱에서 ‘이오대게 하저점’으로 검색해도 됩니다.</p>
+          width="100%" height="360" style="border:0" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen data-i18n-title="a013"></iframe>
+        <p class="map-note" data-i18n="t333">지도에 표시된 위치는 좌표(36.3859354, 129.4061105) 기준입니다. 지도 앱에서 ‘이오대게 하저점’으로 검색해도 됩니다.</p>
       </div>
     </div>
   </section>
@@ -832,50 +869,50 @@
     <div class="wrap">
       <div class="sec-head reveal">
         <span class="sec-tag">FAQ</span>
-        <h2 id="faq-title">자주 묻는 질문</h2>
-        <p>전화로 가장 많이 받는 질문부터 정리했습니다. 가격은 시세에 따라 달라 이 사이트에 적지 않습니다.</p>
+        <h2 id="faq-title" data-i18n="t334">자주 묻는 질문</h2>
+        <p data-i18n="t335">전화로 가장 많이 받는 질문부터 정리했습니다. 가격은 시세에 따라 달라 이 사이트에 적지 않습니다.</p>
       </div>
       <div class="faq">
         <details open>
-          <summary>주차는 어디에 하고, 얼마인가요?</summary>
+          <summary data-i18n="t336">주차는 어디에 하고, 얼마인가요?</summary>
           <div class="a">
-            <p>매장 앞 전면에 무료 주차 20대가 있습니다. 별도 주차비는 받지 않습니다. 주차장에서 차로부터 매장까지 바로 들어올 수 있어, 짐이 많거나 어르신·아이가 함께여도 동선이 짧습니다.</p>
+            <p data-i18n="t337">매장 앞 전면에 무료 주차 20대가 있습니다. 별도 주차비는 받지 않습니다. 주차장에서 차로부터 매장까지 바로 들어올 수 있어, 짐이 많거나 어르신·아이가 함께여도 동선이 짧습니다.</p>
           </div>
         </details>
         <details>
-          <summary>영업시간과 라스트오더는 몇 시인가요?</summary>
+          <summary data-i18n="t338">영업시간과 라스트오더는 몇 시인가요?</summary>
           <div class="a">
-            <p>매일 09:00에 열고 21:00에 닫습니다. 라스트오더는 20:30입니다. 명절·임시휴무는 따로 공지되므로 먼 곳에서 오신다면 출발 전에 0507-1465-8838로 확인해 주세요.</p>
+            <p data-i18n="t339">매일 09:00에 열고 21:00에 닫습니다. 라스트오더는 20:30입니다. 명절·임시휴무는 따로 공지되므로 먼 곳에서 오신다면 출발 전에 0507-1465-8838로 확인해 주세요.</p>
           </div>
         </details>
         <details>
-          <summary>반려견과 함께 식사할 수 있나요?</summary>
+          <summary data-i18n="t340">반려견과 함께 식사할 수 있나요?</summary>
           <div class="a">
-            <p>1층에 애견 전용 룸이 있습니다. 식사 중 반려견은 이 공간에서 머뭅니다. 매장 앞 주차장에서 차로부터 바로 들어올 수 있습니다.</p>
+            <p data-i18n="t341">1층에 애견 전용 룸이 있습니다. 식사 중 반려견은 이 공간에서 머뭅니다. 매장 앞 주차장에서 차로부터 바로 들어올 수 있습니다.</p>
           </div>
         </details>
         <details>
-          <summary>아이와 함께 가도 괜찮은 메뉴가 있나요?</summary>
+          <summary data-i18n="t342">아이와 함께 가도 괜찮은 메뉴가 있나요?</summary>
           <div class="a">
-            <p>수제 이오돈가스와 게딱지 내장볶음밥이 아이들이 잘 먹는 메뉴입니다. 대게탕에 라면사리를 넣어 마무리하는 구성도 있습니다. 어른은 살얼음 대게회, 훈연 대게다리 치즈버터구이, 모차렐라 대게다리 튀김, 대게찜으로 이어지는 4종 코스를 많이 찾습니다.</p>
+            <p data-i18n="t343">수제 이오돈가스와 게딱지 내장볶음밥이 아이들이 잘 먹는 메뉴입니다. 대게탕에 라면사리를 넣어 마무리하는 구성도 있습니다. 어른은 살얼음 대게회, 훈연 대게다리 치즈버터구이, 모차렐라 대게다리 튀김, 대게찜으로 이어지는 4종 코스를 많이 찾습니다.</p>
           </div>
         </details>
         <details>
-          <summary>하저해수욕장까지 걸어갈 수 있나요?</summary>
+          <summary data-i18n="t344">하저해수욕장까지 걸어갈 수 있나요?</summary>
           <div class="a">
-            <p>걸어서 갈 수 있습니다. 매장에서 약 500m, 도보로 7분 정도입니다. 차로는 1분 거리이고 해변 도로변에 무료 주차 30대가 있습니다.</p>
+            <p data-i18n="t345">걸어서 갈 수 있습니다. 매장에서 약 500m, 도보로 7분 정도입니다. 차로는 1분 거리이고 해변 도로변에 무료 주차 30대가 있습니다.</p>
           </div>
         </details>
         <details>
-          <summary>비 오는 날이나 겨울에도 갈 만한 코스가 있나요?</summary>
+          <summary data-i18n="t346">비 오는 날이나 겨울에도 갈 만한 코스가 있나요?</summary>
           <div class="a">
-            <p>삼사해상공원 안의 영덕어촌민속전시관과 영덕신재생에너지전시관이 실내 대안입니다. 다만 두 곳 모두 월요일 휴무이고 운영 시간은 09:00–18:00입니다. 겨울 산행은 12월 15일까지 산불조심기간으로 일부 탐방로가 통제될 수 있어 출발 전 영덕군 공지를 확인하세요.</p>
+            <p data-i18n="t347">삼사해상공원 안의 영덕어촌민속전시관과 영덕신재생에너지전시관이 실내 대안입니다. 다만 두 곳 모두 월요일 휴무이고 운영 시간은 09:00–18:00입니다. 겨울 산행은 12월 15일까지 산불조심기간으로 일부 탐방로가 통제될 수 있어 출발 전 영덕군 공지를 확인하세요.</p>
           </div>
         </details>
         <details>
-          <summary>예약 없이 가도 되나요?</summary>
+          <summary data-i18n="t348">예약 없이 가도 되나요?</summary>
           <div class="a">
-            <p>네이버 플레이스 ‘이오대게 하저점’ <a href="https://m.place.naver.com/restaurant/1090286096/booking" target="_blank" rel="noopener noreferrer">예약 탭</a>에서 날짜·시간을 골라 바로 확정할 수 있습니다(예약하려면 네이버 로그인이 필요합니다). 로그인이 어렵거나 단체·주말 방문이라면 0507-1465-8838로 전화해 자리와 시간을 확인하시는 편이 안전합니다.</p>
+            <p data-i18n="t349">네이버 플레이스 ‘이오대게 하저점’ <a href="https://m.place.naver.com/restaurant/1090286096/booking" target="_blank" rel="noopener noreferrer">예약 탭</a>에서 날짜·시간을 골라 바로 확정할 수 있습니다(예약하려면 네이버 로그인이 필요합니다). 로그인이 어렵거나 단체·주말 방문이라면 0507-1465-8838로 전화해 자리와 시간을 확인하시는 편이 안전합니다.</p>
           </div>
         </details>
       </div>
@@ -886,22 +923,22 @@
     <div class="wrap">
       <div class="sec-head reveal">
         <span class="sec-tag">Sources</span>
-        <h2 id="src-title">이 사이트의 정보 기준</h2>
-        <p>확인한 값만 적고, 확인하지 못한 것은 ‘확인 필요’로 남겼습니다. 기준일은 2026년 12월 7일입니다.</p>
+        <h2 id="src-title" data-i18n="t350">이 사이트의 정보 기준</h2>
+        <p data-i18n="t351">확인한 값만 적고, 확인하지 못한 것은 ‘확인 필요’로 남겼습니다. 기준일은 2026년 12월 7일입니다.</p>
       </div>
       <div class="card sources">
         <ul>
-          <li><strong>매장 정보</strong>(주소·전화·영업시간·주차·애견 룸) — 구글 지도 ‘이오대게 하저점’ 목록에서 주소·전화·요일별 영업시간 09:00–21:00을 조회해 확인했고, 라스트오더 20:30·무료 주차 20대·1층 애견 룸은 매장 제공값입니다. 가격·할인은 확인되지 않아 기재하지 않았습니다.</li>
-          <li><strong>차량 이동 시간·거리</strong> — TMAP 실시간 교통 기준, 2026-12-07 오전 조회. 시간대와 교통 상황에 따라 달라집니다.</li>
-          <li><strong>반려동물 동반</strong> — 한국관광공사 ‘반려동물 동반여행’ 자료(강구항 대게거리·삼사해상공원·영덕해맞이공원·벌영리 메타세콰이어길·대진해수욕장: 야외 동반 가능, 목줄·배변봉투, 맹견 입마개). 고래불해수욕장은 공개 해변 안내 자료의 동반 가능 표기를 따랐습니다.</li>
-          <li><strong>명소 정보</strong> — 영덕군 문화관광 자료, 디지털영덕문화대전(하저해수욕장), 블루로드 공식 코스 안내(A 17.5km·B 15.5km·C 17.5km·D 14.1km).</li>
-          <li><strong>산행 정보</strong> — 팔각산장 주차장(경북 영덕군 달산면 옥계리 43-3) 안내 및 등산로 공개 자료(8봉 원점회귀 4.5km, 2시간 30분–3시간).</li>
-          <li><strong>매장 사진</strong> — 대표님이 보관하신 매장 사진(외관·주차장·홀·상차림) 중 8장을 웹용으로 줄여 사용했습니다. 사진 설명은 사진에 실제로 보이는 것만 적었습니다. 액자 비율이 다른 사진 세 장(외관·야경·상차림)은 여백을 잘라낸 사본을 썼고 원본은 그대로 보관돼 있습니다.</li>
-          <li><strong>첫 화면 배경</strong> — 새벽 동해 바다와 방파제를 표현한 생성 이미지(일러스트)입니다. 하저점이나 하저리 바다를 실제로 촬영한 사진이 아닙니다. 매장과 음식 사진은 모두 실제 촬영본입니다.</li>
-          <li><strong>네이버 예약</strong> — 네이버 플레이스 ‘이오대게 하저점’(place 1090286096) 예약 탭, 2026-12-08 직접 열어 확인. 폐업한 옛 강구점 예약 링크가 아닙니다.</li>
-          <li><strong>방송 소개</strong> — ootb STUDIO 《인기 맛집》 시즌2 1화 영덕 편(유튜브 영상 ID Ol_fROSTGpo, 2026-10-02 공개, 34:05)의 자막과 설명란을 직접 확인했습니다. AI가 이 집을 “영덕 1등 맛집”으로 지목하는 대화가 그 앞에 나오고, 8분 41초는 곽범이 매장에 들어서는 장면입니다. 물회 구성과 상차림·멘트는 그 뒤 식사 장면에 나옵니다. 영상 화면은 저작권상 사이트에 옮기지 않고 유튜브 공식 링크로만 연결했습니다.</li>
+          <li data-i18n="t352"><strong>매장 정보</strong>(주소·전화·영업시간·주차·애견 룸) — 구글 지도 ‘이오대게 하저점’ 목록에서 주소·전화·요일별 영업시간 09:00–21:00을 조회해 확인했고, 라스트오더 20:30·무료 주차 20대·1층 애견 룸은 매장 제공값입니다. 가격·할인은 확인되지 않아 기재하지 않았습니다.</li>
+          <li data-i18n="t353"><strong>차량 이동 시간·거리</strong> — TMAP 실시간 교통 기준, 2026-12-07 오전 조회. 시간대와 교통 상황에 따라 달라집니다.</li>
+          <li data-i18n="t354"><strong>반려동물 동반</strong> — 한국관광공사 ‘반려동물 동반여행’ 자료(강구항 대게거리·삼사해상공원·영덕해맞이공원·벌영리 메타세콰이어길·대진해수욕장: 야외 동반 가능, 목줄·배변봉투, 맹견 입마개). 고래불해수욕장은 공개 해변 안내 자료의 동반 가능 표기를 따랐습니다.</li>
+          <li data-i18n="t355"><strong>명소 정보</strong> — 영덕군 문화관광 자료, 디지털영덕문화대전(하저해수욕장), 블루로드 공식 코스 안내(A 17.5km·B 15.5km·C 17.5km·D 14.1km).</li>
+          <li data-i18n="t356"><strong>산행 정보</strong> — 팔각산장 주차장(경북 영덕군 달산면 옥계리 43-3) 안내 및 등산로 공개 자료(8봉 원점회귀 4.5km, 2시간 30분–3시간).</li>
+          <li data-i18n="t357"><strong>매장 사진</strong> — 대표님이 보관하신 매장 사진(외관·주차장·홀·상차림) 중 8장을 웹용으로 줄여 사용했습니다. 사진 설명은 사진에 실제로 보이는 것만 적었습니다. 액자 비율이 다른 사진 세 장(외관·야경·상차림)은 여백을 잘라낸 사본을 썼고 원본은 그대로 보관돼 있습니다.</li>
+          <li data-i18n="t358"><strong>첫 화면 배경</strong> — 새벽 동해 바다와 방파제를 표현한 생성 이미지(일러스트)입니다. 하저점이나 하저리 바다를 실제로 촬영한 사진이 아닙니다. 매장과 음식 사진은 모두 실제 촬영본입니다.</li>
+          <li data-i18n="t359"><strong>네이버 예약</strong> — 네이버 플레이스 ‘이오대게 하저점’(place 1090286096) 예약 탭, 2026-12-08 직접 열어 확인. 폐업한 옛 강구점 예약 링크가 아닙니다.</li>
+          <li data-i18n="t360"><strong>방송 소개</strong> — ootb STUDIO 《인기 맛집》 시즌2 1화 영덕 편(유튜브 영상 ID Ol_fROSTGpo, 2026-10-02 공개, 34:05)의 자막과 설명란을 직접 확인했습니다. AI가 이 집을 “영덕 1등 맛집”으로 지목하는 대화가 그 앞에 나오고, 8분 41초는 곽범이 매장에 들어서는 장면입니다. 물회 구성과 상차림·멘트는 그 뒤 식사 장면에 나옵니다. 영상 화면은 저작권상 사이트에 옮기지 않고 유튜브 공식 링크로만 연결했습니다.</li>
         </ul>
-        <p class="note">이 사이트는 이오대게 하저점이 운영합니다. 게재된 메뉴 구성·영업시간은 매장 사정에 따라 바뀔 수 있으므로 방문 전 전화 확인을 권합니다.</p>
+        <p class="note" data-i18n="t361">이 사이트는 이오대게 하저점이 운영합니다. 게재된 메뉴 구성·영업시간은 매장 사정에 따라 바뀔 수 있으므로 방문 전 전화 확인을 권합니다.</p>
       </div>
     </div>
   </section>
@@ -911,21 +948,21 @@
   <div class="wrap">
     <div class="foot-grid">
       <div>
-        <h2>이오대게 하저점</h2>
-        <p style="margin:0 0 10px">
+        <h2 data-i18n="t362">이오대게 하저점</h2>
+        <p style="margin:0 0 10px" data-i18n="t363">
           경북 영덕군 강구면 영덕대게로 451<br>
           전화 <a href="tel:+8250714658838">0507-1465-8838</a><br>
           매일 09:00 – 21:00 (라스트오더 20:30)
         </p>
-        <p style="margin:0">매장 앞 무료 주차 20대 · 1층 애견 전용 룸 · 블루 &amp; 화이트 통창 오션뷰</p>
+        <p style="margin:0" data-i18n="t364">매장 앞 무료 주차 20대 · 1층 애견 전용 룸 · 블루 &amp; 화이트 통창 오션뷰</p>
       </div>
       <div>
-        <h2>바로가기</h2>
-        <p style="margin:0 0 10px">
+        <h2 data-i18n="t365">바로가기</h2>
+        <p style="margin:0 0 10px" data-i18n="t366">
           <a href="#broadcast">방송 소개</a> · <a href="#store-photos">매장 사진</a> · <a href="https://m.place.naver.com/restaurant/1090286096/booking" target="_blank" rel="noopener noreferrer">네이버 예약</a><br>
           <a href="#spots">명소 안내</a> · <a href="#faq">자주 묻는 질문</a>
         </p>
-        <p style="margin:0">
+        <p style="margin:0" data-i18n="t367">
           <a href="https://iocrab-bacoi.blogspot.com/" target="_blank" rel="noopener noreferrer">블로그</a> ·
           <a href="guide/hajeo-parking-oceanview.html">주차·오션뷰·4종 코스 상세 안내</a> ·
           <a href="https://iocrab-bacoi.blogspot.com/2026/12/4.html" target="_blank" rel="noopener noreferrer">대게 4종 코스 안내 글</a> ·
@@ -935,14 +972,14 @@
         </p>
       </div>
     </div>
-    <p class="foot-note">
+    <p class="foot-note" data-i18n="t368">
       © 2026 이오대게 하저점 · 영덕대게.kr — 명소 정보는 공개 자료를 기준으로 정리했고, 가격·할인 정보는 게재하지 않습니다.
       이동 시간은 2026-12-07 TMAP 실시간 교통 기준이며 실제와 다를 수 있습니다.
     </p>
   </div>
 </footer>
 
-<a class="totop" href="#top">맨 위로</a>
+<a class="totop" href="#top" data-i18n="t369">맨 위로</a>
 
 <script type="application/ld+json">
 {
