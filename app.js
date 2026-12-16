@@ -73,8 +73,10 @@
       var b = card.querySelector('.course-body');
       var m = (card.className || '').match(/\bc[1-4]\b/);
       head.className = 'cm-head ' + (m ? m[0] : '');
-      head.innerHTML = h ? h.innerHTML : '';
-      body.innerHTML = b ? b.innerHTML : '';
+      head.innerHTML = '';
+      if (h) head.appendChild(h.cloneNode(true));
+      body.innerHTML = '';
+      if (b) body.appendChild(b.cloneNode(true));
       var title = card.querySelector('h3');
       modal.setAttribute('aria-label', title ? title.textContent.trim() : '코스 상세 일정');
     }
