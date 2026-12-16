@@ -1057,7 +1057,16 @@ html.i18n-pending body{opacity:0}
   .hero-facts b{font-size:10px;margin-bottom:2px}
   .hero-facts span{font-size:12.5px;line-height:1.4}
 }
-/* 아주 짧은 화면(≤680px 높이): 히어로 정보 바는 2개만 — 나머지는 아래 '매장 기본 정보'에 그대로 있음 */
-@media (max-width:760px) and (max-height:680px){
+/* 아주 짧거나 아주 좁은 화면: 히어로 정보 바는 2개만 — 나머지는 아래 '매장 기본 정보'에 그대로 있음 */
+@media (max-width:340px), (max-width:760px) and (max-height:680px){
   .hero-facts li:nth-child(n+3){display:none}
+}
+/* 매우 낮은 화면(≤600px 높이, 320×568 등): 정보 바를 접고 히어로를 더 압축 */
+@media (max-width:760px) and (max-height:600px){
+  .hero-facts{display:none}
+  .hero-copy .wrap{padding-top:calc(62px + env(safe-area-inset-top));
+    padding-bottom:calc(70px + env(safe-area-inset-bottom))}
+  h1.cover{font-size:clamp(1.35rem,7vw,1.9rem)}
+  .hero-copy .lead{font-size:13px;line-height:1.55;margin-bottom:16px}
+  .hero-actions .btn{padding:11px 16px;font-size:14px}
 }
