@@ -30,12 +30,16 @@
   ------------------------------------------------------------------ */
   var header = document.querySelector('.site-header');
   var totop = document.querySelector('.totop');
+  // 모바일 하단 고정 CTA — 히어로에는 같은 전화·예약 버튼이 크게 있어 겹침만 생기므로
+  // 히어로를 지난 뒤에만 띄운다.
+  var mcta = document.querySelector('.mcta');
   function updateHeader(y) {
     if (header) {
       header.classList.toggle('is-visible', y > 40);
       header.classList.toggle('is-solid', y > Math.min(360, window.innerHeight * 0.5));
     }
     if (totop) totop.classList.toggle('is-on', y > window.innerHeight * 0.9);
+    if (mcta) mcta.classList.toggle('is-on', y > window.innerHeight * 1.1);
   }
 
   /* 목차 dialog */

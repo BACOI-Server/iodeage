@@ -951,3 +951,94 @@ html.i18n-pending body{opacity:0}
   .lang-btn{padding:9px 11px;font-size:12.5px}
 }
 @media print{.lang-bar,.lang-picker{display:none !important}}
+
+/* ==========================================================================
+   모바일 실측 보정 (≤760px) — 2026-12-16
+   실측 기준: iPhone 390×844 (DPR3, 터치) / 360 / 320
+   - 헤더: 목차 버튼이 화면 밖으로 밀리던 문제(390에서 37px 초과) 해결
+   - 언어 바: 상태바·노치 아래로 내리고 터치 영역 44px
+   - 히어로: 세로 스크림으로 문단 가독성 보강, 하단 정보 바 안전영역 확보
+   - 하단 고정 CTA(전화·네이버 예약) 추가
+   - 코스 상세 창: 여백·닫기 버튼·하단 예약 바 보정
+   ========================================================================== */
+.mcta{display:none}
+
+@media (max-width:760px){
+  /* --- 헤더 한 줄 유지 --- */
+  .site-header{padding-top:calc(8px + env(safe-area-inset-top));padding-bottom:8px}
+  .site-header .wrap{gap:8px;min-width:0}
+  .brand{min-width:0;overflow:hidden}
+  .brand span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .head-actions{flex:none;gap:6px;margin-left:auto}
+  .nav-toggle{flex:none}
+
+  /* --- 언어 선택 바 --- */
+  .lang-bar{top:calc(10px + env(safe-area-inset-top));right:10px;left:10px;max-width:none;
+    height:44px;padding:3px;justify-content:flex-start;
+    -webkit-mask-image:linear-gradient(90deg,#000 0,#000 84%,rgba(0,0,0,.15) 100%);
+    mask-image:linear-gradient(90deg,#000 0,#000 84%,rgba(0,0,0,.15) 100%)}
+  .lang-bar button{display:inline-flex;align-items:center;min-height:36px;padding:0 12px;font-size:13px}
+  .lang-btn{padding:0 12px;min-height:38px;font-size:12.5px}
+
+  /* --- 히어로 --- */
+  html{scroll-padding-top:calc(72px + env(safe-area-inset-top))}
+  .hero-copy .wrap{padding-top:calc(72px + env(safe-area-inset-top))}
+  .hero-copy .lead{font-size:15px;line-height:1.7;max-width:36ch;text-shadow:0 1px 14px rgba(0,0,0,.5)}
+  .layer.scrim{background:
+      linear-gradient(to bottom,rgba(3,11,18,.86) 0%,rgba(3,11,18,.52) 30%,rgba(3,11,18,.38) 52%,
+        rgba(4,13,21,.8) 80%,rgba(4,13,21,.96) 100%)}
+  .hero-facts{padding-bottom:env(safe-area-inset-bottom)}
+  .hero-facts li{padding:10px 14px 12px}
+  .hero-facts b{font-size:10.5px;letter-spacing:.1em;margin-bottom:3px}
+  .hero-facts span{font-size:13.5px;line-height:1.45}
+
+  /* --- 하단 고정 CTA --- */
+  body{padding-bottom:calc(68px + env(safe-area-inset-bottom))}
+  .mcta{
+    position:fixed;left:0;right:0;bottom:0;z-index:70;
+    display:grid;grid-template-columns:1fr 1fr;gap:8px;
+    padding:9px 12px calc(9px + env(safe-area-inset-bottom));
+    background:linear-gradient(to top,rgba(4,13,21,.99) 40%,rgba(4,13,21,.88) 100%);
+    border-top:1px solid rgba(255,255,255,.1);
+    -webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);
+    transform:translateY(110%);opacity:0;visibility:hidden;pointer-events:none;
+    transition:transform .28s var(--ease),opacity .28s ease,visibility .28s
+  }
+  .mcta.is-on{transform:none;opacity:1;visibility:visible;pointer-events:auto}
+  .mcta a{
+    display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;
+    border-radius:999px;font-weight:800;font-size:15.5px;letter-spacing:-.01em;
+    color:#fff;text-decoration:none;box-shadow:0 8px 20px rgba(0,0,0,.35)
+  }
+  .mcta a:active{transform:translateY(1px)}
+  .mcta svg{flex:none}
+  .mcta-call{background:var(--coral)}
+  .mcta-book{background:#03c75a}
+  .totop{bottom:calc(80px + env(safe-area-inset-bottom))}
+
+  /* --- 코스 상세 창 --- */
+  .course-modal{width:calc(100vw - 16px);max-width:calc(100vw - 16px);max-height:92vh}
+  .cm-panel{max-height:92vh;border-radius:16px}
+  .cm-head .course-head{padding:16px 58px 14px 16px;gap:10px}
+  .cm-head .course-head .meta{margin-left:0}
+  .cm-close{width:44px;height:44px;top:10px;right:10px;font-size:22px}
+  .cm-scroll{-webkit-overflow-scrolling:touch}
+  .cm-book{padding:10px 12px calc(10px + env(safe-area-inset-bottom));gap:8px;
+    box-shadow:0 -16px 30px rgba(0,0,0,.45)}
+  .cm-book .btn{flex:1 1 44%;justify-content:center;padding:12px 10px;font-size:14px}
+
+  /* --- 거리표: 종이 패널 안에서 가로 스크롤 부드럽게 --- */
+  .table-wrap{-webkit-overflow-scrolling:touch}
+  #distances td .badge{justify-self:start}
+
+  /* --- 맨 위로: 하단 CTA와 겹치지 않게 작은 원형으로 --- */
+  .totop{width:44px;height:44px;padding:0;border-radius:50%;display:grid;place-items:center;
+    font-size:0;box-shadow:0 8px 20px rgba(0,0,0,.42)}
+  .totop::after{content:"↑";font-size:18px;font-weight:800;line-height:1}
+}
+
+@media (max-width:560px){
+  /* 하단 고정 CTA가 전화·예약을 맡으므로 헤더의 같은 버튼은 숨긴다 */
+  .head-actions > .btn-sm{display:none}
+}
+@media print{.mcta{display:none !important}}
