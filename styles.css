@@ -1070,3 +1070,14 @@ html.i18n-pending body{opacity:0}
   .hero-copy .lead{font-size:13px;line-height:1.55;margin-bottom:16px}
   .hero-actions .btn{padding:11px 16px;font-size:14px}
 }
+/* 낮은 화면: 코스 상세 창을 화면에 꽉 채우고 예약 바를 한 줄로 */
+@media (max-width:760px) and (max-height:700px){
+  .course-modal{width:calc(100vw - 8px);max-width:calc(100vw - 8px);max-height:96vh}
+  .cm-panel{max-height:96vh;border-radius:12px}
+  .cm-head .course-head{padding:12px 52px 10px 12px;gap:8px}
+  .cm-head .course-head .meta span{font-size:11.5px;padding:4px 9px}
+  .cm-head{flex:none}
+  .cm-book{flex:none;flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;gap:6px;
+    padding:8px 10px calc(8px + env(safe-area-inset-bottom))}
+  .cm-book .btn{flex:0 0 auto;min-height:44px;padding:10px 14px;font-size:13px;white-space:nowrap}
+}
