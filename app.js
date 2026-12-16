@@ -57,6 +57,58 @@
   }
 
   /* ------------------------------------------------------------------
+     코스 카드 → 상세 일정 dialog
+  ------------------------------------------------------------------ */
+  (function courseDialog() {
+    var modal = document.getElementById('course-modal');
+    if (!modal || typeof modal.showModal !== 'function') return;
+    var cards = Array.prototype.slice.call(document.querySelectorAll('.course'));
+    var head = modal.querySelector('[data-cm-head]');
+    var body = modal.querySelector('[data-cm-body]');
+    var closeBtn = modal.querySelector('[data-cm-close]');
+    var lastTrigger = null;
+
+    function fill(card) {
+      var h = card.querySelector('.course-head');
+      var b = card.querySelector('.course-body');
+      var m = (card.className || '').match(/\bc[1-4]\b/);
+      head.className = 'cm-head ' + (m ? m[0] : '');
+      head.innerHTML = h ? h.innerHTML : '';
+      body.innerHTML = b ? b.innerHTML : '';
+      var title = card.querySelector('h3');
+      modal.setAttribute('aria-label', title ? title.textContent.trim() : '코스 상세 일정');
+    }
+
+    function open(card, trigger) {
+      lastTrigger = trigger || null;
+      fill(card);
+      modal.showModal();
+      body.scrollTop = 0;
+    }
+
+    function close() {
+      if (modal.open) modal.close();
+    }
+
+    function restore() {
+      if (lastTrigger && document.contains(lastTrigger)) lastTrigger.focus();
+      lastTrigger = null;
+    }
+
+    cards.forEach(function (card) {
+      card.addEventListener('click', function (e) {
+        if (e.target.closest('a')) return; /* 카드 안의 링크는 그대로 동작 */
+        open(card, card.querySelector('[data-open-course]'));
+      });
+    });
+
+    if (closeBtn) closeBtn.addEventListener('click', close);
+    modal.addEventListener('click', function (e) { if (e.target === modal) close(); });
+    modal.addEventListener('close', restore);
+    document.addEventListener('iodeage:lang', function () { if (modal.open) modal.close(); });
+  })();
+
+  /* ------------------------------------------------------------------
      Scene 1 — hero layers
   ------------------------------------------------------------------ */
   var cine = document.querySelector('.cine');
