@@ -1,20 +1,212 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://bacoi-server.github.io/iodeage/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bacoi-server.github.io/iodeage/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bacoi-server.github.io/iodeage/en/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bacoi-server.github.io/iodeage/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bacoi-server.github.io/iodeage/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://bacoi-server.github.io/iodeage/zh-hant/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://bacoi-server.github.io/iodeage/vi/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://bacoi-server.github.io/iodeage/th/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://bacoi-server.github.io/iodeage/id/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://bacoi-server.github.io/iodeage/ms/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://bacoi-server.github.io/iodeage/tl/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://bacoi-server.github.io/iodeage/ru/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bacoi-server.github.io/iodeage/"/>
+  </url>
+  <url>
+    <loc>https://bacoi-server.github.io/iodeage/en/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bacoi-server.github.io/iodeage/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bacoi-server.github.io/iodeage/en/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bacoi-server.github.io/iodeage/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bacoi-server.github.io/iodeage/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://bacoi-server.github.io/iodeage/zh-hant/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://bacoi-server.github.io/iodeage/vi/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://bacoi-server.github.io/iodeage/th/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://bacoi-server.github.io/iodeage/id/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://bacoi-server.github.io/iodeage/ms/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://bacoi-server.github.io/iodeage/tl/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://bacoi-server.github.io/iodeage/ru/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bacoi-server.github.io/iodeage/"/>
+  </url>
+  <url>
+    <loc>https://bacoi-server.github.io/iodeage/ja/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bacoi-server.github.io/iodeage/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bacoi-server.github.io/iodeage/en/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bacoi-server.github.io/iodeage/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bacoi-server.github.io/iodeage/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://bacoi-server.github.io/iodeage/zh-hant/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://bacoi-server.github.io/iodeage/vi/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://bacoi-server.github.io/iodeage/th/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://bacoi-server.github.io/iodeage/id/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://bacoi-server.github.io/iodeage/ms/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://bacoi-server.github.io/iodeage/tl/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://bacoi-server.github.io/iodeage/ru/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bacoi-server.github.io/iodeage/"/>
+  </url>
+  <url>
+    <loc>https://bacoi-server.github.io/iodeage/zh-hans/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bacoi-server.github.io/iodeage/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bacoi-server.github.io/iodeage/en/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bacoi-server.github.io/iodeage/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bacoi-server.github.io/iodeage/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://bacoi-server.github.io/iodeage/zh-hant/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://bacoi-server.github.io/iodeage/vi/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://bacoi-server.github.io/iodeage/th/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://bacoi-server.github.io/iodeage/id/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://bacoi-server.github.io/iodeage/ms/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://bacoi-server.github.io/iodeage/tl/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://bacoi-server.github.io/iodeage/ru/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bacoi-server.github.io/iodeage/"/>
+  </url>
+  <url>
+    <loc>https://bacoi-server.github.io/iodeage/zh-hant/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bacoi-server.github.io/iodeage/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bacoi-server.github.io/iodeage/en/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bacoi-server.github.io/iodeage/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bacoi-server.github.io/iodeage/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://bacoi-server.github.io/iodeage/zh-hant/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://bacoi-server.github.io/iodeage/vi/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://bacoi-server.github.io/iodeage/th/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://bacoi-server.github.io/iodeage/id/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://bacoi-server.github.io/iodeage/ms/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://bacoi-server.github.io/iodeage/tl/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://bacoi-server.github.io/iodeage/ru/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bacoi-server.github.io/iodeage/"/>
+  </url>
+  <url>
+    <loc>https://bacoi-server.github.io/iodeage/vi/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bacoi-server.github.io/iodeage/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bacoi-server.github.io/iodeage/en/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bacoi-server.github.io/iodeage/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bacoi-server.github.io/iodeage/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://bacoi-server.github.io/iodeage/zh-hant/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://bacoi-server.github.io/iodeage/vi/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://bacoi-server.github.io/iodeage/th/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://bacoi-server.github.io/iodeage/id/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://bacoi-server.github.io/iodeage/ms/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://bacoi-server.github.io/iodeage/tl/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://bacoi-server.github.io/iodeage/ru/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bacoi-server.github.io/iodeage/"/>
+  </url>
+  <url>
+    <loc>https://bacoi-server.github.io/iodeage/th/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bacoi-server.github.io/iodeage/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bacoi-server.github.io/iodeage/en/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bacoi-server.github.io/iodeage/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bacoi-server.github.io/iodeage/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://bacoi-server.github.io/iodeage/zh-hant/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://bacoi-server.github.io/iodeage/vi/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://bacoi-server.github.io/iodeage/th/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://bacoi-server.github.io/iodeage/id/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://bacoi-server.github.io/iodeage/ms/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://bacoi-server.github.io/iodeage/tl/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://bacoi-server.github.io/iodeage/ru/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bacoi-server.github.io/iodeage/"/>
+  </url>
+  <url>
+    <loc>https://bacoi-server.github.io/iodeage/id/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bacoi-server.github.io/iodeage/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bacoi-server.github.io/iodeage/en/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bacoi-server.github.io/iodeage/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bacoi-server.github.io/iodeage/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://bacoi-server.github.io/iodeage/zh-hant/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://bacoi-server.github.io/iodeage/vi/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://bacoi-server.github.io/iodeage/th/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://bacoi-server.github.io/iodeage/id/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://bacoi-server.github.io/iodeage/ms/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://bacoi-server.github.io/iodeage/tl/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://bacoi-server.github.io/iodeage/ru/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bacoi-server.github.io/iodeage/"/>
+  </url>
+  <url>
+    <loc>https://bacoi-server.github.io/iodeage/ms/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bacoi-server.github.io/iodeage/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bacoi-server.github.io/iodeage/en/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bacoi-server.github.io/iodeage/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bacoi-server.github.io/iodeage/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://bacoi-server.github.io/iodeage/zh-hant/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://bacoi-server.github.io/iodeage/vi/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://bacoi-server.github.io/iodeage/th/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://bacoi-server.github.io/iodeage/id/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://bacoi-server.github.io/iodeage/ms/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://bacoi-server.github.io/iodeage/tl/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://bacoi-server.github.io/iodeage/ru/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bacoi-server.github.io/iodeage/"/>
+  </url>
+  <url>
+    <loc>https://bacoi-server.github.io/iodeage/tl/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bacoi-server.github.io/iodeage/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bacoi-server.github.io/iodeage/en/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bacoi-server.github.io/iodeage/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bacoi-server.github.io/iodeage/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://bacoi-server.github.io/iodeage/zh-hant/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://bacoi-server.github.io/iodeage/vi/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://bacoi-server.github.io/iodeage/th/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://bacoi-server.github.io/iodeage/id/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://bacoi-server.github.io/iodeage/ms/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://bacoi-server.github.io/iodeage/tl/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://bacoi-server.github.io/iodeage/ru/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bacoi-server.github.io/iodeage/"/>
+  </url>
+  <url>
+    <loc>https://bacoi-server.github.io/iodeage/ru/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bacoi-server.github.io/iodeage/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bacoi-server.github.io/iodeage/en/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bacoi-server.github.io/iodeage/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://bacoi-server.github.io/iodeage/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://bacoi-server.github.io/iodeage/zh-hant/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://bacoi-server.github.io/iodeage/vi/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://bacoi-server.github.io/iodeage/th/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://bacoi-server.github.io/iodeage/id/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://bacoi-server.github.io/iodeage/ms/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://bacoi-server.github.io/iodeage/tl/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://bacoi-server.github.io/iodeage/ru/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bacoi-server.github.io/iodeage/"/>
   </url>
   <url>
     <loc>https://bacoi-server.github.io/iodeage/llms.txt</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://bacoi-server.github.io/iodeage/guide/hajeo-parking-oceanview.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
