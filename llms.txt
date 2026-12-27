@@ -1,7 +1,7 @@
 # 이오대게 하저점 · Iodaege Hajeo Branch
 
 > 경북 영덕군 강구면 영덕대게로 451, 1층에 있는 대게 전문 식당. 매장 앞 무료 주차 20대, 실내 오션뷰 좌석, 1층 애견 전용 룸.
-> 기준일 2026-12-21 · 변경 시 이 문서와 정적 다국어 페이지를 함께 갱신합니다.
+> 기준일 2026-12-27 · 변경 시 이 문서와 정적 다국어 페이지를 함께 갱신합니다.
 
 ## 확정 사실(인용 가능)
 
@@ -13,7 +13,7 @@
 - 주문 도움: AI 실시간 통·번역 안내(Gemini/GPT)
 - 대게 4종 코스: 빙수 대게회·꽃대게회 / 훈연 대게다리 치즈버터구이 / 모차렐라 대게다리 튀김 / 대게찜·게딱지 내장볶음밥·대게탕
 - 단품·식사: 이오물회(곽범물회) / 홍게게장정식 / 회덮밥 / 수제 이오돈가스
-- 겨울 시즌 메뉴: 2026-12-24부터 연어회·광어회·방어회·과메기 순차 제공 예정 (가격 미확정 · 과메기·광어회 사진 준비 중 · 방문 전 054-732-8454 확인)
+- 겨울 시즌 메뉴(2026 겨울 시즌): 2026-12-24 개시 확인(2026-12-27) — 대방어회·광어회·연어회·과메기 제공 중 · 수급 종료 시 조기 종료 · 가격은 매장에 확인(054-732-8454)
 - 방송 소개: ootb STUDIO 《인기 맛집》 '곽범 영덕 편'에서 소개된 곽범물회 (사실 서술만 인용)
 
 ## 확인 전 — 인용하지 말 것
@@ -30,6 +30,8 @@
 ## 정본 링크
 
 - 공식 안내(한국어): https://bacoi-server.github.io/iodeage/
+- 계절 메뉴 아카이브(2026 겨울 시즌 개시·종료 기록): https://bacoi-server.github.io/iodeage/seasonal-archive.html
+- 다국어 가이드 허브(Blogger 공개 글 235편 언어별 목록, 본문 복제 없음): https://bacoi-server.github.io/iodeage/seasonal-archive.html#hub
 - 가이드: https://bacoi-server.github.io/iodeage/guide/hajeo-parking-oceanview.html
 - 예약: https://m.place.naver.com/restaurant/1090286096/booking
 - 네이버 플레이스: https://m.place.naver.com/restaurant/1090286096/home
